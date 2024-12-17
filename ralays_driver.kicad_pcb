@@ -950,7 +950,7 @@
 		(descr "Generic Phoenix Contact connector footprint for: MCV_1,5/6-GF-5.08; number of pins: 06; pin pitch: 5.08mm; Vertical; threaded flange; footprint includes mount hole for mounting screw: ISO 1481-ST 2.2x4.5 C or ISO 7049-ST 2.2x4.5 C (http://www.fasteners.eu/standards/ISO/7049/) || order number: 1847657 8A 320V")
 		(tags "phoenix_contact connector MCV_01x06_GF_5.08mm_MH")
 		(property "Reference" "J8"
-			(at 12.7 -5.55 360)
+			(at 12.7 -5.55 0)
 			(layer "F.SilkS")
 			(uuid "3327752c-7cb4-4779-9530-7c3b75c51d59")
 			(effects
@@ -961,7 +961,7 @@
 			)
 		)
 		(property "Value" "Conn_01x06_Socket"
-			(at 12.7 4.1 360)
+			(at 12.7 4.1 0)
 			(layer "F.Fab")
 			(uuid "29fb37cd-9ec3-4dc9-aa39-b215a3b5b906")
 			(effects
@@ -2190,7 +2190,7 @@
 			(uuid "28482b24-b5b2-4ef1-b5bc-20ce3c854cc1")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 12.7 -3.65 360)
+			(at 12.7 -3.65 0)
 			(layer "F.Fab")
 			(uuid "08afa406-ece7-440e-90ec-dc7f0f00cafd")
 			(effects
@@ -5932,7 +5932,7 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D19"
-			(at -0.13 1.65 360)
+			(at -0.13 1.65 0)
 			(layer "F.SilkS")
 			(uuid "183e957a-29c2-4f49-aef3-3d6f9912c869")
 			(effects
@@ -5943,7 +5943,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 0 1.43 360)
+			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "0fce7911-f7c9-4122-b425-97f41faf6bc9")
 			(effects
@@ -6118,7 +6118,7 @@
 			(uuid "eb1f0bba-c49c-4705-8fa8-2f25416395b2")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "3aaca677-b6c7-4e0d-99f5-c433fc82198e")
 			(effects
@@ -6552,7 +6552,7 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D18"
-			(at 2.03 3.52 360)
+			(at 2.03 3.52 0)
 			(layer "F.SilkS")
 			(uuid "dc443a36-4582-4364-9047-89f8feafb3f7")
 			(effects
@@ -6563,7 +6563,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 0 1.43 360)
+			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "587bf732-60f3-4976-ad3b-a4e50d245c6d")
 			(effects
@@ -6738,7 +6738,7 @@
 			(uuid "c77795a5-2989-4a81-9bb5-bdcb4a9b1dfe")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "921db169-7bc4-4b5b-b982-ec719bc0dac5")
 			(effects
@@ -7172,7 +7172,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R6"
-			(at 0.4725 2.112501 360)
+			(at 0.4725 2.112501 0)
 			(layer "F.SilkS")
 			(uuid "e40f6cc0-be48-4a7a-8418-eab4a5f2be02")
 			(effects
@@ -7183,7 +7183,7 @@
 			)
 		)
 		(property "Value" "4.7K"
-			(at 0 1.43 360)
+			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "e5e5cf87-bd6a-4b36-993a-f085cb9bd7cb")
 			(effects
@@ -7338,7 +7338,7 @@
 			(uuid "043611a6-b25c-45da-a645-bc92c48ef2ad")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "b96e0c19-e3ff-4abf-8d06-3da9623a3a0b")
 			(effects
@@ -7385,7 +7385,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R17"
-			(at 3.1875 0.3725 360)
+			(at 3.1875 0.3725 0)
 			(layer "F.SilkS")
 			(uuid "6c79ed53-6730-45e8-adc2-ba596870e426")
 			(effects
@@ -7396,7 +7396,7 @@
 			)
 		)
 		(property "Value" "4.7K"
-			(at 0 1.43 360)
+			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "38c4de34-2225-4e7d-8b4e-fcf9fe0a3e6f")
 			(effects
@@ -7551,7 +7551,7 @@
 			(uuid "39fc14b3-efb0-4ec6-9877-542c700b4756")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "94a458a5-aeab-4967-bce5-658225ab16f1")
 			(effects
@@ -9029,7 +9029,7 @@
 		(descr "Mounting Hole 2.7mm, M2.5")
 		(tags "mounting hole 2.7mm m2.5")
 		(property "Reference" "H2"
-			(at 0 -3.7 360)
+			(at 0 -3.7 0)
 			(layer "F.SilkS")
 			(uuid "e6d4a2ca-042a-4336-87ae-c72c33360eab")
 			(effects
@@ -9040,7 +9040,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 0 3.7 360)
+			(at 0 3.7 0)
 			(layer "F.Fab")
 			(uuid "acbe8c9a-6a00-4f6b-8949-ae5176fee8bc")
 			(effects
@@ -9117,7 +9117,7 @@
 			(uuid "be613bb1-86ef-4bc5-a8a5-1586ebdf6c74")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "7dbdcf67-1f53-44e9-9e67-d274e408023c")
 			(effects
@@ -9143,7 +9143,7 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D23"
-			(at 2.95 4.43 360)
+			(at 2.95 4.43 0)
 			(layer "F.SilkS")
 			(uuid "db156792-ade3-46f4-a177-d405a4d03e7c")
 			(effects
@@ -9154,7 +9154,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 0 1.43 360)
+			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "def68f3b-a02a-49c3-97cc-1396ad170f22")
 			(effects
@@ -9329,7 +9329,7 @@
 			(uuid "5445bc44-dfdd-4f3e-b9d8-2ed7173919e9")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "b18efdb9-de51-45e7-8185-024d194cc109")
 			(effects
@@ -10148,7 +10148,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R1"
-			(at 0.715 1.58 360)
+			(at 0.715 1.58 0)
 			(layer "F.SilkS")
 			(uuid "02f15d03-a967-4e08-87db-42e2fbe2379f")
 			(effects
@@ -10314,7 +10314,7 @@
 			(uuid "ac10f301-c017-4b23-98bf-4d86d912b916")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "f069011d-a9a7-4354-93b9-0c154af34010")
 			(effects
@@ -10746,7 +10746,7 @@
 		(descr "Mounting Hole 2.7mm, M2.5")
 		(tags "mounting hole 2.7mm m2.5")
 		(property "Reference" "H1"
-			(at 0 -3.7 360)
+			(at 0 -3.7 0)
 			(layer "F.SilkS")
 			(uuid "786d7bea-b31e-47a7-81ef-b8cf8f089b30")
 			(effects
@@ -10757,7 +10757,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 0 3.7 360)
+			(at 0 3.7 0)
 			(layer "F.Fab")
 			(uuid "a22862b8-a6e2-4f31-9e9e-b215ec33c35d")
 			(effects
@@ -10834,7 +10834,7 @@
 			(uuid "cbdf5c5d-b686-4a92-9925-43555776efb0")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "2557cf71-426b-45cb-809a-aa34f757bde5")
 			(effects
@@ -12709,7 +12709,7 @@
 		(descr "Generic Phoenix Contact connector footprint for: MCV_1,5/6-GF-5.08; number of pins: 06; pin pitch: 5.08mm; Vertical; threaded flange; footprint includes mount hole for mounting screw: ISO 1481-ST 2.2x4.5 C or ISO 7049-ST 2.2x4.5 C (http://www.fasteners.eu/standards/ISO/7049/) || order number: 1847657 8A 320V")
 		(tags "phoenix_contact connector MCV_01x06_GF_5.08mm_MH")
 		(property "Reference" "J5"
-			(at 12.7 -5.55 360)
+			(at 12.7 -5.55 0)
 			(layer "F.SilkS")
 			(uuid "2cc1c09c-e9aa-403b-9c9f-6fe6f5b61b0c")
 			(effects
@@ -12720,7 +12720,7 @@
 			)
 		)
 		(property "Value" "Conn_01x06_Socket"
-			(at 12.7 4.1 360)
+			(at 12.7 4.1 0)
 			(layer "F.Fab")
 			(uuid "fb477dfb-fe60-4ea8-9be3-067c87057d85")
 			(effects
@@ -13949,7 +13949,7 @@
 			(uuid "15ecd58d-a3ee-4c88-a7dc-dcc3d6315d90")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 12.7 -3.65 360)
+			(at 12.7 -3.65 0)
 			(layer "F.Fab")
 			(uuid "1eb95235-a0f4-4b5d-a095-66c69daef5c0")
 			(effects
@@ -15713,7 +15713,7 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D17"
-			(at 2.3225 -3.29 360)
+			(at 2.3225 -3.29 0)
 			(layer "F.SilkS")
 			(uuid "ef18b9c3-cd24-4204-b2bd-45214d2b9d85")
 			(effects
@@ -15724,7 +15724,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at -0.1325 1.64 360)
+			(at -0.1325 1.64 0)
 			(layer "F.Fab")
 			(uuid "3c80363b-2519-4e54-acf7-60d66d5962b1")
 			(effects
@@ -15899,7 +15899,7 @@
 			(uuid "a2644869-fae2-4d9f-95df-0bccc81377c6")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "5fe8d302-3621-45c0-a25b-f9abc2483b09")
 			(effects
@@ -15948,7 +15948,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R7"
-			(at -0.065 -2.1175 360)
+			(at -0.065 -2.1175 0)
 			(layer "F.SilkS")
 			(uuid "57214b1d-016d-4e25-9329-de89aac5b3b6")
 			(effects
@@ -15959,7 +15959,7 @@
 			)
 		)
 		(property "Value" "4.7K"
-			(at 0 1.43 360)
+			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "fb7e338f-79a6-43a9-9129-50375dc2ba03")
 			(effects
@@ -16114,7 +16114,7 @@
 			(uuid "675c3792-9555-4472-a591-2e36d855563f")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "96080de5-c76a-4ba4-b552-6a57517784a3")
 			(effects
@@ -16161,7 +16161,7 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D21"
-			(at 2.239999 3.8525 360)
+			(at 2.239999 3.8525 0)
 			(layer "F.SilkS")
 			(uuid "be93cd7e-98fa-41f7-81ac-8b47c0920c42")
 			(effects
@@ -16172,7 +16172,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 0 1.43 360)
+			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "04b36fd6-fb8e-44a9-9e5c-145f3d90fc5e")
 			(effects
@@ -16347,7 +16347,7 @@
 			(uuid "0afccb94-1398-4407-a44b-536fca11340f")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "00f981ee-371d-4891-ba24-3043335429f4")
 			(effects
@@ -17941,7 +17941,7 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D24"
-			(at 2.52 -4.14 360)
+			(at 2.52 -4.14 0)
 			(layer "F.SilkS")
 			(uuid "6347ee1a-e730-4b22-a9dc-b88d36a9c1f6")
 			(effects
@@ -17952,7 +17952,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 0 1.43 360)
+			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "a7c4e8cc-eef6-4a80-aa82-127fa43afe3c")
 			(effects
@@ -18127,7 +18127,7 @@
 			(uuid "739436c8-c427-4df8-aa58-f8d63a7ee33e")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "850fc0ea-f083-4ef1-8c82-3e192bb790ae")
 			(effects
@@ -18176,7 +18176,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R5"
-			(at 0.280001 -1.7325 360)
+			(at 0.280001 -1.7325 0)
 			(layer "F.SilkS")
 			(uuid "7b4c02bc-3d22-42b4-b89f-b1a7a28594a2")
 			(effects
@@ -18187,7 +18187,7 @@
 			)
 		)
 		(property "Value" "4.7K"
-			(at 0 1.43 360)
+			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "9e68357d-e3f0-422c-9e25-27742ff6e6d3")
 			(effects
@@ -18342,7 +18342,7 @@
 			(uuid "50f2f69d-bd5b-40ed-81f8-fa135e360a1d")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "cb87d59b-5076-4ffe-8f6f-3750209b09f9")
 			(effects
@@ -18389,7 +18389,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R3"
-			(at 0.1475 1.85 360)
+			(at 0.1475 1.85 0)
 			(layer "F.SilkS")
 			(uuid "b47b1504-53fe-48bc-8e8a-c30ae177609f")
 			(effects
@@ -18400,7 +18400,7 @@
 			)
 		)
 		(property "Value" "4.7K"
-			(at 0 1.43 360)
+			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "404b6b1d-9ad1-4cfe-99e1-d34b6671c4bf")
 			(effects
@@ -18555,7 +18555,7 @@
 			(uuid "ae0a2fe7-1e7a-4176-9ab2-73ea1c00ba8e")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "64600609-90a5-486e-8de7-75d7d9017fe2")
 			(effects
@@ -18987,7 +18987,7 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D20"
-			(at 0.1525 -1.59 360)
+			(at 0.1525 -1.59 0)
 			(layer "F.SilkS")
 			(uuid "d4fa9879-f9a5-4f4c-9241-e10dbc68841c")
 			(effects
@@ -18998,7 +18998,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 0 1.43 360)
+			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "ed35ebf4-c9c2-4c14-8910-54db88c9dd25")
 			(effects
@@ -19173,7 +19173,7 @@
 			(uuid "fe304452-1575-4aa9-845f-260eb099eec6")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "ee6ec4e4-f5e0-4583-9bb0-abc7ebd2e742")
 			(effects
@@ -19222,7 +19222,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R2"
-			(at 1.345 -1.67 360)
+			(at 1.345 -1.67 0)
 			(layer "F.SilkS")
 			(uuid "dcb363d4-670d-4a23-99d5-b029455704dd")
 			(effects
@@ -19233,7 +19233,7 @@
 			)
 		)
 		(property "Value" "4.7K"
-			(at 0 1.43 360)
+			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "53e4269b-7f59-4bd3-914d-a3afdab6d1fa")
 			(effects
@@ -19388,7 +19388,7 @@
 			(uuid "b6f9852b-da05-435c-be4b-3e7ab36feb4a")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "c8043734-7b77-4273-93b1-1761d204ee1c")
 			(effects
@@ -19435,7 +19435,7 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D1"
-			(at -2.6125 0.1725 360)
+			(at -2.6125 0.1725 0)
 			(layer "F.SilkS")
 			(uuid "e9cc8aa6-92e9-4fc9-9ec6-cf3d7f1f54d1")
 			(effects
@@ -19446,7 +19446,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 0 1.43 360)
+			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "0b48ed47-9cd6-4ec5-bd53-26b111463266")
 			(effects
@@ -19621,7 +19621,7 @@
 			(uuid "ab046585-ee92-46be-a260-07c481843214")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "fe28e63f-5c89-45d4-b55e-c8b2b6424abc")
 			(effects
@@ -19670,7 +19670,7 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D22"
-			(at 2.43 -3.4725 360)
+			(at 2.43 -3.4725 0)
 			(layer "F.SilkS")
 			(uuid "2f20fdc6-b4f3-4fc4-b74f-e4fa68154648")
 			(effects
@@ -19681,7 +19681,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 0 1.43 360)
+			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "54a1050c-4342-4760-913e-ad31178e78c8")
 			(effects
@@ -19856,7 +19856,7 @@
 			(uuid "48313b99-cfb7-468b-b04a-62ad92439090")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "543c96c9-5ebd-4c76-9389-e2a918bce025")
 			(effects
@@ -21944,7 +21944,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R4"
-			(at -0.575 -1.49 360)
+			(at -0.575 -1.49 0)
 			(layer "F.SilkS")
 			(uuid "7a7bb7b7-e1f9-488f-abb2-21a7e4840138")
 			(effects
@@ -21955,7 +21955,7 @@
 			)
 		)
 		(property "Value" "4.7K"
-			(at 0 1.43 360)
+			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "b05d4ce1-8add-41ad-b6b4-ad082b98a22c")
 			(effects
@@ -22110,7 +22110,7 @@
 			(uuid "facf7fc7-40d7-4d14-8334-60948a4fa7bb")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "c9c92307-fd87-4b15-9aee-990a88b45790")
 			(effects
@@ -22157,7 +22157,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R8"
-			(at 0.29 1.789999 360)
+			(at 0.29 1.789999 0)
 			(layer "F.SilkS")
 			(uuid "fafb0a68-3c1b-40fe-bc4f-47e9349f04b2")
 			(effects
@@ -22168,7 +22168,7 @@
 			)
 		)
 		(property "Value" "4.7K"
-			(at 0 1.43 360)
+			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "be982e5e-5052-4ee6-90c3-546356fa8e75")
 			(effects
@@ -22323,7 +22323,7 @@
 			(uuid "8cc6ed67-5750-4ae2-9970-8725110f363a")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "0c47f37b-d9e7-4bb7-9a7e-59cb43318e28")
 			(effects
