@@ -4,6 +4,12 @@
 	(generator_version "8.0")
 	(uuid "001e153b-bcb4-4739-a368-4544d80703ad")
 	(paper "A4")
+	(title_block
+		(title "ralays_dirver")
+		(date "2025-01-03")
+		(rev "V0.0.1")
+		(company "lonyu-eworld")
+	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x02_Socket"
 			(pin_names
@@ -6121,7 +6127,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Phoenix_MC_HighVoltage:PhoenixContact_MCV_1,5_6-GF-5.08_1x06_P5.08mm_Vertical_ThreadedFlange_MountHole"
+		(property "Footprint" "Connector_Phoenix_MC_HighVoltage:PhoenixContact_MCV_1,5_6-GF-5.08_1x06_P5.08mm_1.6mm_Vertical_ThreadedFlange_MountHole"
 			(at 269.24 78.74 0)
 			(effects
 				(font
@@ -6203,7 +6209,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Phoenix_MC_HighVoltage:PhoenixContact_MCV_1,5_6-GF-5.08_1x06_P5.08mm_Vertical_ThreadedFlange_MountHole"
+		(property "Footprint" "Connector_Phoenix_MC_HighVoltage:PhoenixContact_MCV_1,5_6-GF-5.08_1x06_P5.08mm_1.6mm_Vertical_ThreadedFlange_MountHole"
 			(at 269.24 93.98 0)
 			(effects
 				(font
@@ -6353,7 +6359,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Phoenix_MC_HighVoltage:PhoenixContact_MCV_1,5_4-GF-5.08_1x04_P5.08mm_Vertical_ThreadedFlange_MountHole"
+		(property "Footprint" "Connector_Phoenix_MC_HighVoltage:PhoenixContact_MCV_1,5_4-GF-5.08_1x04_P5.08mm_1.6mm_Vertical_ThreadedFlange_MountHole"
 			(at 257.81 116.84 0)
 			(effects
 				(font
@@ -6499,7 +6505,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Phoenix_MC_HighVoltage:PhoenixContact_MCV_1,5_4-GF-5.08_1x04_P5.08mm_Vertical_ThreadedFlange_MountHole"
+		(property "Footprint" "Connector_Phoenix_MC_HighVoltage:PhoenixContact_MCV_1,5_4-GF-5.08_1x04_P5.08mm_1.6mm_Vertical_ThreadedFlange_MountHole"
 			(at 217.17 116.84 0)
 			(effects
 				(font
@@ -6639,7 +6645,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Phoenix_MC_HighVoltage:PhoenixContact_MCV_1,5_6-GF-5.08_1x06_P5.08mm_Vertical_ThreadedFlange_MountHole"
+		(property "Footprint" "Connector_Phoenix_MC_HighVoltage:PhoenixContact_MCV_1,5_6-GF-5.08_1x06_P5.08mm_1.6mm_Vertical_ThreadedFlange_MountHole"
 			(at 224.79 91.44 0)
 			(effects
 				(font
@@ -6721,7 +6727,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Phoenix_MC_HighVoltage:PhoenixContact_MCV_1,5_6-GF-5.08_1x06_P5.08mm_Vertical_ThreadedFlange_MountHole"
+		(property "Footprint" "Connector_Phoenix_MC_HighVoltage:PhoenixContact_MCV_1,5_6-GF-5.08_1x06_P5.08mm_1.6mm_Vertical_ThreadedFlange_MountHole"
 			(at 224.79 74.93 0)
 			(effects
 				(font
@@ -6871,7 +6877,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Phoenix_MC_HighVoltage:PhoenixContact_MCV_1,5_8-GF-5.08_1x08_P5.08mm_Vertical_ThreadedFlange_MountHole"
+		(property "Footprint" "Connector_Phoenix_MC_HighVoltage:PhoenixContact_MCV_1,5_8-GF-5.08_1x08_P5.08mm_1.6mm_Vertical_ThreadedFlange_MountHole"
 			(at 236.22 40.64 0)
 			(effects
 				(font
