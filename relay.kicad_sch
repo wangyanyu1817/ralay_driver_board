@@ -940,7 +940,6 @@
 	(hierarchical_label "NC"
 		(shape input)
 		(at 148.59 86.36 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -952,7 +951,6 @@
 	(hierarchical_label "COM"
 		(shape input)
 		(at 129.54 88.9 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -964,7 +962,6 @@
 	(hierarchical_label "+5V"
 		(shape input)
 		(at 151.13 78.74 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -976,7 +973,6 @@
 	(hierarchical_label "NO"
 		(shape input)
 		(at 148.59 91.44 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -988,7 +984,6 @@
 	(hierarchical_label "coil_input"
 		(shape input)
 		(at 130.81 78.74 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1007,7 +1002,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0c7169f3-a6bf-42e2-922e-017e615adf76")
-		(property "Reference" "D36"
+		(property "Reference" "D7"
 			(at 139.7 57.15 0)
 			(effects
 				(font
@@ -1069,43 +1064,27 @@
 			)
 		)
 		(pin "2"
-			(uuid "5e8fcf6b-7d85-4570-9fa7-d3323cd22ea0")
+			(uuid "0bb15629-2549-4779-9086-142fa878475a")
 		)
 		(pin "1"
-			(uuid "2895f970-2608-42d6-bc51-54794952a28a")
+			(uuid "0ecf7cf6-5ffc-4f3a-bddf-75450013355d")
 		)
 		(instances
 			(project "ralays_driver"
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/1ec7bcdb-64c7-4c94-a37d-dfc2d33e2229"
-					(reference "D36")
+				(path "/001e153b-bcb4-4739-a368-4544d80703ad/2f571f4b-020c-4af0-81cb-701c8dfe517f"
+					(reference "D7")
 					(unit 1)
 				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/629db35b-46d9-45aa-a8cf-cd635035b31e"
-					(reference "D39")
+				(path "/001e153b-bcb4-4739-a368-4544d80703ad/34ff4c15-59b1-45ed-bbaa-03c122efada2"
+					(reference "D11")
 					(unit 1)
 				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/6605b066-4cc9-4987-9faf-dd0598819876"
-					(reference "D37")
+				(path "/001e153b-bcb4-4739-a368-4544d80703ad/8e20404e-1c69-4163-84e2-50441c8a3b1f"
+					(reference "D3")
 					(unit 1)
 				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/71f6f3c9-033c-47b7-819b-af6b0de11c3e"
-					(reference "D40")
-					(unit 1)
-				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/80991a58-3f9d-488b-9f91-5e91050a5945"
-					(reference "D35")
-					(unit 1)
-				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/bc4b4cc0-ea5b-449d-bed3-e3e07241ca01"
-					(reference "D34")
-					(unit 1)
-				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/e2105f34-2286-41e0-ad2f-aded7cadf022"
-					(reference "D38")
-					(unit 1)
-				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/f09267aa-3811-44b9-ac48-c437fc0454f8"
-					(reference "D33")
+				(path "/001e153b-bcb4-4739-a368-4544d80703ad/cfe1f0f5-5856-4bb4-81a0-1e2ed0917c7f"
+					(reference "D15")
 					(unit 1)
 				)
 			)
@@ -1121,7 +1100,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "336570e9-00e2-4d34-afb9-b18cb90e712c")
-		(property "Reference" "R4"
+		(property "Reference" "R3"
 			(at 147.32 45.72 90)
 			(effects
 				(font
@@ -1165,43 +1144,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "e1a03f02-5a2f-40c1-b182-751a0a40e866")
+			(uuid "9993adfb-754a-4ba6-a11c-c85fb19554cd")
 		)
 		(pin "2"
-			(uuid "bad0c77c-6292-424b-8f2b-f224e10761e1")
+			(uuid "609d9771-ff3e-43b2-bf99-4f63fef4cc0f")
 		)
 		(instances
-			(project ""
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/1ec7bcdb-64c7-4c94-a37d-dfc2d33e2229"
-					(reference "R4")
-					(unit 1)
-				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/629db35b-46d9-45aa-a8cf-cd635035b31e"
-					(reference "R7")
-					(unit 1)
-				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/6605b066-4cc9-4987-9faf-dd0598819876"
-					(reference "R5")
-					(unit 1)
-				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/71f6f3c9-033c-47b7-819b-af6b0de11c3e"
-					(reference "R8")
-					(unit 1)
-				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/80991a58-3f9d-488b-9f91-5e91050a5945"
+			(project "ralays_driver"
+				(path "/001e153b-bcb4-4739-a368-4544d80703ad/2f571f4b-020c-4af0-81cb-701c8dfe517f"
 					(reference "R3")
 					(unit 1)
 				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/bc4b4cc0-ea5b-449d-bed3-e3e07241ca01"
-					(reference "R2")
+				(path "/001e153b-bcb4-4739-a368-4544d80703ad/34ff4c15-59b1-45ed-bbaa-03c122efada2"
+					(reference "R5")
 					(unit 1)
 				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/e2105f34-2286-41e0-ad2f-aded7cadf022"
-					(reference "R6")
-					(unit 1)
-				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/f09267aa-3811-44b9-ac48-c437fc0454f8"
+				(path "/001e153b-bcb4-4739-a368-4544d80703ad/8e20404e-1c69-4163-84e2-50441c8a3b1f"
 					(reference "R1")
+					(unit 1)
+				)
+				(path "/001e153b-bcb4-4739-a368-4544d80703ad/cfe1f0f5-5856-4bb4-81a0-1e2ed0917c7f"
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -1217,7 +1180,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "41a1c9b8-f109-44b2-a7c3-d34fb46b9f14")
-		(property "Reference" "K4"
+		(property "Reference" "K3"
 			(at 139.7 68.58 90)
 			(effects
 				(font
@@ -1262,52 +1225,36 @@
 			)
 		)
 		(pin "1"
-			(uuid "ed0a291e-d393-4bc7-8b79-ba3a0cf39c8a")
+			(uuid "71023064-34f0-48f1-a468-5f53d2c0c5b0")
 		)
 		(pin "5"
-			(uuid "e87f56f1-06cb-4475-8275-8b00ec25717e")
+			(uuid "16c7e393-19a4-407a-bb71-b3a2335cd2e9")
 		)
 		(pin "3"
-			(uuid "62a9a6b9-f1c3-42c7-82f5-4a7e71fd9c2c")
+			(uuid "88b37360-627c-46e8-add7-4eca16edb155")
 		)
 		(pin "4"
-			(uuid "88c244c3-596c-4d38-a800-b1f7787890b1")
+			(uuid "c3894154-2ae5-4475-8086-f5f6ee041d8d")
 		)
 		(pin "2"
-			(uuid "e8e2f221-2694-4938-bb6d-f21fbf6a3de0")
+			(uuid "e7aab9d1-03f0-4a60-9f89-97e9975f98d3")
 		)
 		(instances
 			(project "ralays_driver"
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/1ec7bcdb-64c7-4c94-a37d-dfc2d33e2229"
-					(reference "K4")
-					(unit 1)
-				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/629db35b-46d9-45aa-a8cf-cd635035b31e"
-					(reference "K7")
-					(unit 1)
-				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/6605b066-4cc9-4987-9faf-dd0598819876"
-					(reference "K5")
-					(unit 1)
-				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/71f6f3c9-033c-47b7-819b-af6b0de11c3e"
-					(reference "K8")
-					(unit 1)
-				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/80991a58-3f9d-488b-9f91-5e91050a5945"
+				(path "/001e153b-bcb4-4739-a368-4544d80703ad/2f571f4b-020c-4af0-81cb-701c8dfe517f"
 					(reference "K3")
 					(unit 1)
 				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/bc4b4cc0-ea5b-449d-bed3-e3e07241ca01"
-					(reference "K2")
+				(path "/001e153b-bcb4-4739-a368-4544d80703ad/34ff4c15-59b1-45ed-bbaa-03c122efada2"
+					(reference "K5")
 					(unit 1)
 				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/e2105f34-2286-41e0-ad2f-aded7cadf022"
-					(reference "K6")
-					(unit 1)
-				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/f09267aa-3811-44b9-ac48-c437fc0454f8"
+				(path "/001e153b-bcb4-4739-a368-4544d80703ad/8e20404e-1c69-4163-84e2-50441c8a3b1f"
 					(reference "K1")
+					(unit 1)
+				)
+				(path "/001e153b-bcb4-4739-a368-4544d80703ad/cfe1f0f5-5856-4bb4-81a0-1e2ed0917c7f"
+					(reference "K7")
 					(unit 1)
 				)
 			)
@@ -1323,7 +1270,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "550ef731-e63b-4962-9c36-ce574b02227c")
-		(property "Reference" "D20"
+		(property "Reference" "D6"
 			(at 135.5725 45.72 0)
 			(effects
 				(font
@@ -1367,43 +1314,27 @@
 			)
 		)
 		(pin "2"
-			(uuid "83ddfc9d-72f3-4814-b46b-16c3436b2979")
+			(uuid "23f39d35-2eda-4cf2-a569-db151fc18672")
 		)
 		(pin "1"
-			(uuid "97b4e354-57e2-43ca-ace6-086fa2e95ecb")
+			(uuid "c894fc3c-434b-46e6-b677-4b7bb44883f0")
 		)
 		(instances
-			(project ""
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/1ec7bcdb-64c7-4c94-a37d-dfc2d33e2229"
-					(reference "D20")
+			(project "ralays_driver"
+				(path "/001e153b-bcb4-4739-a368-4544d80703ad/2f571f4b-020c-4af0-81cb-701c8dfe517f"
+					(reference "D6")
 					(unit 1)
 				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/629db35b-46d9-45aa-a8cf-cd635035b31e"
-					(reference "D23")
+				(path "/001e153b-bcb4-4739-a368-4544d80703ad/34ff4c15-59b1-45ed-bbaa-03c122efada2"
+					(reference "D10")
 					(unit 1)
 				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/6605b066-4cc9-4987-9faf-dd0598819876"
-					(reference "D21")
+				(path "/001e153b-bcb4-4739-a368-4544d80703ad/8e20404e-1c69-4163-84e2-50441c8a3b1f"
+					(reference "D2")
 					(unit 1)
 				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/71f6f3c9-033c-47b7-819b-af6b0de11c3e"
-					(reference "D24")
-					(unit 1)
-				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/80991a58-3f9d-488b-9f91-5e91050a5945"
-					(reference "D19")
-					(unit 1)
-				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/bc4b4cc0-ea5b-449d-bed3-e3e07241ca01"
-					(reference "D18")
-					(unit 1)
-				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/e2105f34-2286-41e0-ad2f-aded7cadf022"
-					(reference "D22")
-					(unit 1)
-				)
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad/f09267aa-3811-44b9-ac48-c437fc0454f8"
-					(reference "D17")
+				(path "/001e153b-bcb4-4739-a368-4544d80703ad/cfe1f0f5-5856-4bb4-81a0-1e2ed0917c7f"
+					(reference "D14")
 					(unit 1)
 				)
 			)

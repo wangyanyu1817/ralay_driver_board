@@ -37,9 +37,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.762,
-          "height": 1.524,
-          "width": 1.524
+          "drill": 0.0,
+          "height": 9.0,
+          "width": 9.0
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -48,7 +48,7 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "min_clearance": 0.0
         }
       },
       "diff_pair_dimensions": [
@@ -509,6 +509,14 @@
       {
         "netclass": "relays",
         "pattern": "/OUT*"
+      },
+      {
+        "netclass": "relays",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "relays",
+        "pattern": "+24V"
       }
     ]
   },
@@ -628,38 +636,22 @@
   "sheets": [
     [
       "001e153b-bcb4-4739-a368-4544d80703ad",
-      "根目录"
+      "Root"
     ],
     [
-      "f09267aa-3811-44b9-ac48-c437fc0454f8",
-      "relay"
-    ],
-    [
-      "bc4b4cc0-ea5b-449d-bed3-e3e07241ca01",
+      "8e20404e-1c69-4163-84e2-50441c8a3b1f",
       "relay1"
     ],
     [
-      "80991a58-3f9d-488b-9f91-5e91050a5945",
-      "relay2"
-    ],
-    [
-      "1ec7bcdb-64c7-4c94-a37d-dfc2d33e2229",
+      "2f571f4b-020c-4af0-81cb-701c8dfe517f",
       "relay3"
     ],
     [
-      "6605b066-4cc9-4987-9faf-dd0598819876",
-      "relay4"
-    ],
-    [
-      "e2105f34-2286-41e0-ad2f-aded7cadf022",
+      "34ff4c15-59b1-45ed-bbaa-03c122efada2",
       "relay5"
     ],
     [
-      "629db35b-46d9-45aa-a8cf-cd635035b31e",
-      "relay6"
-    ],
-    [
-      "71f6f3c9-033c-47b7-819b-af6b0de11c3e",
+      "cfe1f0f5-5856-4bb4-81a0-1e2ed0917c7f",
       "relay7"
     ]
   ],
