@@ -9,8 +9,8 @@
 	(paper "A4")
 	(title_block
 		(title "ralays_driver")
-		(date "2025-03-20")
-		(rev "V0.2.0")
+		(date "2025-03-21")
+		(rev "V0.2.1")
 		(company "lonyu-eworld")
 	)
 	(layers
@@ -8992,8 +8992,8 @@
 		(layer "Edge.Cuts")
 		(uuid "c32685dd-e744-414c-90f8-9e7486704221")
 	)
-	(gr_text "LonYu\nEworld\nralay_driver\n2025-03-20\nV0.2.0"
-		(at 139.2 125.2 -90)
+	(gr_text "LonYu\nEworld\nralay_driver\n常开型继电器驱动板\n2025-03-20\nV0.2.0"
+		(at 137 126 270)
 		(layer "B.SilkS")
 		(uuid "1f9af282-ac98-4685-953b-9368f379a511")
 		(effects
