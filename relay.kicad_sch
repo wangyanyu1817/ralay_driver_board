@@ -949,7 +949,7 @@
 		(uuid "0df9c058-78bc-4461-ab27-048359713656")
 	)
 	(hierarchical_label "COM"
-		(shape input)
+		(shape output)
 		(at 129.54 88.9 180)
 		(effects
 			(font
@@ -1188,7 +1188,7 @@
 				)
 			)
 		)
-		(property "Value" "G5LE-1"
+		(property "Value" "G5LE-1-DC5"
 			(at 139.7 71.12 90)
 			(effects
 				(font

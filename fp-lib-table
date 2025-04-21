@@ -1,4 +1,6 @@
 (fp_lib_table
   (version 7)
   (lib (name "Copper_Bar")(type "KiCad")(uri "${KIPRJMOD}/Copper_Bar.pretty")(options "")(descr ""))
+  (lib (name "MountingHole_1mm_NPTH")(type "KiCad")(uri "${KIPRJMOD}/MountingHole_1mm_NPTH.pretty")(options "")(descr ""))
+  (lib (name "cut")(type "KiCad")(uri "${KIPRJMOD}/cut.pretty")(options "")(descr ""))
 )

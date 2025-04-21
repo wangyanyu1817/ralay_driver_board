@@ -1,4 +1,4 @@
-24692677782869799
+24696163557669227
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -67332,6 +67332,13 @@ mounting hole 8.4mm m8
 0
 9
 1
+MountingHole_1mm_NPTH
+MountingHole_1mm_NPTH
+
+
+0
+0
+0
 Mounting_Wuerth
 Mounting_Wuerth_WA-SMSE-ExternalM3_H5mm_9771050360
 Mounting Hardware, external M3, height 5, Wuerth electronics 9771050360 (https://katalog.we-online.com/em/datasheet/9771050360.pdf), generated with kicad-footprint-generator
@@ -99364,3 +99371,10 @@ Varistor VF
 0
 2
 2
+cut
+power_cut
+
+
+0
+0
+0
