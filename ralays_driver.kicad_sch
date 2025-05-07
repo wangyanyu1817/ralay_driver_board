@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20231120)
+	(version 20250114)
 	(generator "eeschema")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(uuid "001e153b-bcb4-4739-a368-4544d80703ad")
 	(paper "A4")
 	(title_block
@@ -13,7 +13,9 @@
 	(lib_symbols
 		(symbol "Connector:Conn_01x02_Socket"
 			(pin_names
-				(offset 1.016) hide)
+				(offset 1.016)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -87,10 +89,10 @@
 				)
 			)
 			(symbol "Conn_01x02_Socket_1_1"
-				(arc
-					(start 0 -2.032)
-					(mid -0.5058 -2.54)
-					(end 0 -3.048)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -111,10 +113,10 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy -0.508 0)
-					)
+				(arc
+					(start 0 -0.508)
+					(mid -0.5058 0)
+					(end 0 0.508)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -124,9 +126,9 @@
 					)
 				)
 				(arc
-					(start 0 0.508)
-					(mid -0.5058 0)
-					(end 0 -0.508)
+					(start 0 -3.048)
+					(mid -0.5058 -2.54)
+					(end 0 -2.032)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -172,10 +174,13 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "Connector:Conn_01x05_Socket"
 			(pin_names
-				(offset 1.016) hide)
+				(offset 1.016)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -249,57 +254,9 @@
 				)
 			)
 			(symbol "Conn_01x05_Socket_1_1"
-				(arc
-					(start 0 -4.572)
-					(mid -0.5058 -5.08)
-					(end 0 -5.588)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -2.032)
-					(mid -0.5058 -2.54)
-					(end 0 -3.048)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 				(polyline
 					(pts
-						(xy -1.27 -5.08) (xy -0.508 -5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -2.54) (xy -0.508 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy -0.508 0)
+						(xy -1.27 5.08) (xy -0.508 5.08)
 					)
 					(stroke
 						(width 0.1524)
@@ -323,7 +280,31 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 5.08) (xy -0.508 5.08)
+						(xy -1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -2.54) (xy -0.508 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -5.08) (xy -0.508 -5.08)
 					)
 					(stroke
 						(width 0.1524)
@@ -334,33 +315,57 @@
 					)
 				)
 				(arc
-					(start 0 0.508)
-					(mid -0.5058 0)
-					(end 0 -0.508)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 3.048)
-					(mid -0.5058 2.54)
-					(end 0 2.032)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 5.588)
+					(start 0 4.572)
 					(mid -0.5058 5.08)
-					(end 0 4.572)
+					(end 0 5.588)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 2.032)
+					(mid -0.5058 2.54)
+					(end 0 3.048)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -0.508)
+					(mid -0.5058 0)
+					(end 0 0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -3.048)
+					(mid -0.5058 -2.54)
+					(end 0 -2.032)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -5.588)
+					(mid -0.5058 -5.08)
+					(end 0 -4.572)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -460,6 +465,7 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "Mechanical:MountingHole"
 			(pin_names
@@ -542,11 +548,16 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "Mechanical:MountingHole_Pad"
-			(pin_numbers hide)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
-				(offset 1.016) hide)
+				(offset 1.016)
+				(hide yes)
+			)
 			(exclude_from_sim yes)
 			(in_bom no)
 			(on_board yes)
@@ -644,6 +655,7 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 	)
 	(junction
@@ -2702,6 +2714,10 @@
 	(sheet
 		(at 100.33 100.33)
 		(size 16.51 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
@@ -2732,53 +2748,53 @@
 		)
 		(pin "+5V" input
 			(at 100.33 104.14 180)
+			(uuid "561c1cac-799e-4e16-b21f-59b2a6e5d736")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "561c1cac-799e-4e16-b21f-59b2a6e5d736")
 		)
 		(pin "NO" input
 			(at 116.84 102.87 0)
+			(uuid "19aaed3d-bf7f-4adb-8e90-6b9b6e911dc7")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "19aaed3d-bf7f-4adb-8e90-6b9b6e911dc7")
 		)
 		(pin "NC" input
 			(at 116.84 107.95 0)
+			(uuid "c82a6712-bc9b-42c8-adf4-322bf7ab8a5b")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "c82a6712-bc9b-42c8-adf4-322bf7ab8a5b")
 		)
 		(pin "coil_input" input
 			(at 100.33 106.68 180)
+			(uuid "d0f63205-de73-46bc-9324-796f949597ea")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "d0f63205-de73-46bc-9324-796f949597ea")
 		)
 		(pin "COM" output
 			(at 116.84 105.41 0)
+			(uuid "de8ec2b4-361a-4e0f-9a15-ed44964fa39d")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "de8ec2b4-361a-4e0f-9a15-ed44964fa39d")
 		)
 		(instances
 			(project "ralays_driver"
@@ -2791,6 +2807,10 @@
 	(sheet
 		(at 146.05 100.33)
 		(size 16.51 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
@@ -2821,53 +2841,53 @@
 		)
 		(pin "+5V" input
 			(at 146.05 104.14 180)
+			(uuid "c04c94f6-dc79-40ea-b04c-70107ee33367")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "c04c94f6-dc79-40ea-b04c-70107ee33367")
 		)
 		(pin "NO" input
 			(at 162.56 102.87 0)
+			(uuid "d2ca62db-4b46-4192-aca8-93ab4f123cde")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "d2ca62db-4b46-4192-aca8-93ab4f123cde")
 		)
 		(pin "NC" input
 			(at 162.56 107.95 0)
+			(uuid "70812402-ff89-45ae-bd0a-e835ddb95bdd")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "70812402-ff89-45ae-bd0a-e835ddb95bdd")
 		)
 		(pin "coil_input" input
 			(at 146.05 106.68 180)
+			(uuid "384f940e-7bbe-4186-bc32-a05de21eed40")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "384f940e-7bbe-4186-bc32-a05de21eed40")
 		)
 		(pin "COM" output
 			(at 162.56 105.41 0)
+			(uuid "5ee61ddb-e0a5-45e6-b018-cca265d402a2")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "5ee61ddb-e0a5-45e6-b018-cca265d402a2")
 		)
 		(instances
 			(project "ralays_driver"
@@ -2880,6 +2900,10 @@
 	(sheet
 		(at 54.61 100.33)
 		(size 16.51 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
@@ -2910,53 +2934,53 @@
 		)
 		(pin "+5V" input
 			(at 54.61 104.14 180)
+			(uuid "a486ea24-8eaf-4c62-8a8b-ae44f4b44a63")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "a486ea24-8eaf-4c62-8a8b-ae44f4b44a63")
 		)
 		(pin "NO" input
 			(at 71.12 102.87 0)
+			(uuid "953a978d-1a31-42c7-955b-4005dda20c65")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "953a978d-1a31-42c7-955b-4005dda20c65")
 		)
 		(pin "NC" input
 			(at 71.12 107.95 0)
+			(uuid "57a84939-144b-43de-92fb-e2790ed944ba")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "57a84939-144b-43de-92fb-e2790ed944ba")
 		)
 		(pin "coil_input" input
 			(at 54.61 106.68 180)
+			(uuid "53b30b6b-0381-4f83-8b81-9a9cbb200da9")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "53b30b6b-0381-4f83-8b81-9a9cbb200da9")
 		)
 		(pin "COM" output
 			(at 71.12 105.41 0)
+			(uuid "4dfa059f-84db-43df-9527-94ae96a6904a")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "4dfa059f-84db-43df-9527-94ae96a6904a")
 		)
 		(instances
 			(project "ralays_driver"
@@ -2969,6 +2993,10 @@
 	(sheet
 		(at 190.5 100.33)
 		(size 16.51 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
@@ -2999,53 +3027,53 @@
 		)
 		(pin "+5V" input
 			(at 190.5 104.14 180)
+			(uuid "987068a4-4105-4712-af20-b22085e03e37")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "987068a4-4105-4712-af20-b22085e03e37")
 		)
 		(pin "NO" input
 			(at 207.01 102.87 0)
+			(uuid "dec838d1-5dd9-4d64-9103-0e5da07ffe14")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "dec838d1-5dd9-4d64-9103-0e5da07ffe14")
 		)
 		(pin "NC" input
 			(at 207.01 107.95 0)
+			(uuid "1397b6b4-bead-4eb5-bcf4-8e349de1770b")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "1397b6b4-bead-4eb5-bcf4-8e349de1770b")
 		)
 		(pin "coil_input" input
 			(at 190.5 106.68 180)
+			(uuid "591a00b3-0acf-4046-a946-79a95268256c")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "591a00b3-0acf-4046-a946-79a95268256c")
 		)
 		(pin "COM" output
 			(at 207.01 105.41 0)
+			(uuid "f2d76972-1db9-48dd-9df9-1c872f140af4")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "f2d76972-1db9-48dd-9df9-1c872f140af4")
 		)
 		(instances
 			(project "ralays_driver"
@@ -3060,4 +3088,5 @@
 			(page "1")
 		)
 	)
+	(embedded_fonts no)
 )

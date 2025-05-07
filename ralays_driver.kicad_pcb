@@ -1,7 +1,7 @@
 (kicad_pcb
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(general
 		(thickness 1.67)
 		(legacy_teardrops no)
@@ -15,34 +15,34 @@
 	)
 	(layers
 		(0 "F.Cu" signal)
-		(31 "B.Cu" signal)
-		(32 "B.Adhes" user "B.Adhesive")
-		(33 "F.Adhes" user "F.Adhesive")
-		(34 "B.Paste" user)
-		(35 "F.Paste" user)
-		(36 "B.SilkS" user "B.Silkscreen")
-		(37 "F.SilkS" user "F.Silkscreen")
-		(38 "B.Mask" user)
-		(39 "F.Mask" user)
-		(40 "Dwgs.User" user "User.Drawings")
-		(41 "Cmts.User" user "User.Comments")
-		(42 "Eco1.User" user "User.Eco1")
-		(43 "Eco2.User" user "User.Eco2")
-		(44 "Edge.Cuts" user)
-		(45 "Margin" user)
-		(46 "B.CrtYd" user "B.Courtyard")
-		(47 "F.CrtYd" user "F.Courtyard")
-		(48 "B.Fab" user)
-		(49 "F.Fab" user)
-		(50 "User.1" user)
-		(51 "User.2" user)
-		(52 "User.3" user)
-		(53 "User.4" user)
-		(54 "User.5" user)
-		(55 "User.6" user)
-		(56 "User.7" user)
-		(57 "User.8" user)
-		(58 "User.9" user)
+		(2 "B.Cu" signal)
+		(9 "F.Adhes" user "F.Adhesive")
+		(11 "B.Adhes" user "B.Adhesive")
+		(13 "F.Paste" user)
+		(15 "B.Paste" user)
+		(5 "F.SilkS" user "F.Silkscreen")
+		(7 "B.SilkS" user "B.Silkscreen")
+		(1 "F.Mask" user)
+		(3 "B.Mask" user)
+		(17 "Dwgs.User" user "User.Drawings")
+		(19 "Cmts.User" user "User.Comments")
+		(21 "Eco1.User" user "User.Eco1")
+		(23 "Eco2.User" user "User.Eco2")
+		(25 "Edge.Cuts" user)
+		(27 "Margin" user)
+		(31 "F.CrtYd" user "F.Courtyard")
+		(29 "B.CrtYd" user "B.Courtyard")
+		(35 "F.Fab" user)
+		(33 "B.Fab" user)
+		(39 "User.1" user)
+		(41 "User.2" user)
+		(43 "User.3" user)
+		(45 "User.4" user)
+		(47 "User.5" user)
+		(49 "User.6" user)
+		(51 "User.7" user)
+		(53 "User.8" user)
+		(55 "User.9" user)
 	)
 	(setup
 		(stackup
@@ -86,10 +86,11 @@
 		)
 		(pad_to_mask_clearance 0)
 		(allow_soldermask_bridges_in_footprints no)
+		(tenting front back)
 		(grid_origin 56 129.4)
 		(pcbplotparams
-			(layerselection 0x0000100_7ffffffe)
-			(plot_on_all_layers_selection 0x0001100_00000000)
+			(layerselection 0x00000000_00000000_55555555_55575550)
+			(plot_on_all_layers_selection 0x00000000_00000000_00000000_02020000)
 			(disableapertmacros no)
 			(usegerberextensions no)
 			(usegerberattributes yes)
@@ -99,7 +100,6 @@
 			(dashed_line_gap_ratio 3.000000)
 			(svgprecision 4)
 			(plotframeref no)
-			(viasonmask no)
 			(mode 1)
 			(useauxorigin no)
 			(hpglpennumber 1)
@@ -107,16 +107,19 @@
 			(hpglpendiameter 15.000000)
 			(pdf_front_fp_property_popups yes)
 			(pdf_back_fp_property_popups yes)
+			(pdf_metadata yes)
+			(pdf_single_document no)
 			(dxfpolygonmode yes)
 			(dxfimperialunits yes)
 			(dxfusepcbnewfont yes)
 			(psnegative no)
 			(psa4output no)
-			(plotreference yes)
-			(plotvalue yes)
-			(plotfptext yes)
-			(plotinvisibletext no)
+			(plot_black_and_white yes)
 			(sketchpadsonfab no)
+			(plotpadnumbers no)
+			(hidednponfab no)
+			(sketchdnponfab yes)
+			(crossoutdnponfab yes)
 			(subtractmaskfromsilk no)
 			(outputformat 3)
 			(mirror no)
@@ -165,19 +168,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "911a70ad-84c7-4556-a7e5-0f706344859a")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -327,7 +317,7 @@
 		(pad "1" smd roundrect
 			(at -0.825 0 90)
 			(size 0.8 0.95)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net 14 "Net-(D14-A)")
 			(pintype "passive")
@@ -336,12 +326,13 @@
 		(pad "2" smd roundrect
 			(at 0.825 0 90)
 			(size 0.8 0.95)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net 1 "+5V")
 			(pintype "passive")
 			(uuid "e8f966f0-6792-4f9f-8629-efdfcd5548be")
 		)
+		(embedded_fonts no)
 		(model "${KICAD8_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -378,19 +369,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "76c57dcc-acda-423e-a845-567d7c2e3ea6")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -433,7 +411,7 @@
 				(width 0.15)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "Cmts.User")
 			(uuid "bb1a8355-9878-45a5-a49e-99297114fe9d")
 		)
@@ -444,7 +422,7 @@
 				(width 0.05)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "F.CrtYd")
 			(uuid "2f4d3b32-e565-4560-a59c-bc964ff92d0f")
 		)
@@ -467,6 +445,7 @@
 			(remove_unused_layers no)
 			(uuid "eca6409f-58b2-4546-bf87-712700194f5e")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "MountingHole:MountingHole_3.2mm_M3_Pad"
 		(layer "F.Cu")
@@ -492,19 +471,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2f9db6ec-c6e6-48f0-96a7-6480c7588c7e")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -547,7 +513,7 @@
 				(width 0.15)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "Cmts.User")
 			(uuid "b7c049f7-7ade-4318-9407-eec5f072b772")
 		)
@@ -558,7 +524,7 @@
 				(width 0.05)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "F.CrtYd")
 			(uuid "c5209bda-5211-4e18-be98-5219a6d76f57")
 		)
@@ -581,6 +547,7 @@
 			(remove_unused_layers no)
 			(uuid "e9f11a50-5a4c-42bc-802f-0109c9ef1e19")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "MountingHole_1mm_NPTH:MountingHole_1mm_NPTH"
 		(layer "F.Cu")
@@ -604,19 +571,6 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "1fbfe1f2-bb29-48f6-9e40-548dc651805e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "MountingHole_1mm_NPTH:MountingHole_1mm_NPTH"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4a9e3532-8bf0-40a0-b168-4b3111b8a1f9")
 			(effects
 				(font
 					(size 1 1)
@@ -667,11 +621,12 @@
 			(at 0 0)
 			(size 1.1 1.1)
 			(drill 1.1)
-			(layers "F&B.Cu" "*.Adhes" "*.Paste" "*.SilkS" "*.Mask" "Dwgs.User" "Eco1.User"
+			(layers "*.Cu" "*.Adhes" "*.Paste" "*.SilkS" "*.Mask" "Dwgs.User" "Eco1.User"
 				"Eco2.User"
 			)
 			(uuid "06690f1d-86de-4720-b0cb-daf16fe19938")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Relay_THT:Relay_SPDT_Omron-G5LE-1"
 		(layer "F.Cu")
@@ -701,21 +656,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Relay_THT:Relay_SPDT_Omron-G5LE-1"
-			(at 0 0 -90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a3d341fd-72aa-41b5-a1fb-f16f814ffd5d")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Datasheet" "http://www.omron.com/ecb/products/pdf/en-g5le.pdf"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -728,7 +670,7 @@
 			)
 		)
 		(property "Description" "Omron G5LE relay, Miniature Single Pole, SPDT, 10A"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -1046,6 +988,7 @@
 			(pintype "passive")
 			(uuid "3b6befa8-c17c-4db9-ab9c-c4739fe4cf91")
 		)
+		(embedded_fonts no)
 		(model "${KICAD8_3DMODEL_DIR}/Relay_THT.3dshapes/Relay_SPDT_Omron-G5LE-1.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -1082,19 +1025,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4e2c9c10-4e7f-40a4-8a72-6c1d4f871c32")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -1137,7 +1067,7 @@
 				(width 0.15)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "Cmts.User")
 			(uuid "d88d564c-5817-43f0-bc73-7ee5e4c8b62c")
 		)
@@ -1148,7 +1078,7 @@
 				(width 0.05)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "F.CrtYd")
 			(uuid "2dc62357-fa92-4a2d-a422-d9baa9fe0cc0")
 		)
@@ -1171,6 +1101,7 @@
 			(remove_unused_layers no)
 			(uuid "90eae6a1-2ee2-49dc-9773-8ac9937c6b26")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Connector_Phoenix_MC_HighVoltage:PhoenixContact_MCV_1,5_2-GF-5.08_1x02_P5.08mm_Vertical_ThreadedFlange_MountHole"
 		(layer "F.Cu")
@@ -1196,19 +1127,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "Connector_Phoenix_MC_HighVoltage:PhoenixContact_MCV_1,5_2-GF-5.08_1x02_P5.08mm_Vertical_ThreadedFlange_MountHole"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "61e9d41f-465e-438a-898d-424ce8d6ba09")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -1244,28 +1162,6 @@
 		(sheetname "根目录")
 		(sheetfile "ralays_driver.kicad_sch")
 		(attr through_hole)
-		(fp_circle
-			(center -4.5 0)
-			(end -2.29 0)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(fill none)
-			(layer "B.SilkS")
-			(uuid "11536915-b172-47a7-a217-a608996e6aac")
-		)
-		(fp_circle
-			(center 9.58 0)
-			(end 11.79 0)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(fill none)
-			(layer "B.SilkS")
-			(uuid "f9cc8f41-d596-4c90-a5f8-8ec55f26a44a")
-		)
 		(fp_line
 			(start -7.21 -3.21)
 			(end -7.21 3.01)
@@ -1655,7 +1551,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "F.SilkS")
 			(uuid "71318460-06fc-4e71-9859-a02c69785f0f")
 		)
@@ -1666,9 +1562,31 @@
 				(width 0.12)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "F.SilkS")
 			(uuid "45b1d986-1a3f-46b1-8f67-4c4a4b9f2c40")
+		)
+		(fp_circle
+			(center -4.5 0)
+			(end -2.29 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.SilkS")
+			(uuid "11536915-b172-47a7-a217-a608996e6aac")
+		)
+		(fp_circle
+			(center 9.58 0)
+			(end 11.79 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.SilkS")
+			(uuid "f9cc8f41-d596-4c90-a5f8-8ec55f26a44a")
 		)
 		(fp_circle
 			(center -4.5 0)
@@ -1677,7 +1595,7 @@
 				(width 0.05)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "B.CrtYd")
 			(uuid "729dffcf-6884-4b6e-9a01-142f6beb39cc")
 		)
@@ -1688,7 +1606,7 @@
 				(width 0.05)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "B.CrtYd")
 			(uuid "aca95ad9-fe01-408f-9ca4-2225704dd636")
 		)
@@ -1739,7 +1657,7 @@
 				(width 0.1)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "B.Fab")
 			(uuid "44ed2f5b-74d5-4f3a-81bd-524168d68d55")
 		)
@@ -1750,7 +1668,7 @@
 				(width 0.1)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "B.Fab")
 			(uuid "e110eeb3-1210-432e-a3fd-2349e562af67")
 		)
@@ -1902,6 +1820,7 @@
 			(pintype "passive")
 			(uuid "7922cec3-93c0-4afd-94fd-f6d0993aa5e4")
 		)
+		(embedded_fonts no)
 		(model "${KICAD8_3DMODEL_DIR}/Connector_Phoenix_MC_HighVoltage.3dshapes/PhoenixContact_MCV_1,5_2-GF-5.08_1x02_P5.08mm_Vertical_ThreadedFlange_MountHole.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -1936,19 +1855,6 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "1438688e-0585-4877-9f0a-d49bafb8145f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "MountingHole_1mm_NPTH:MountingHole_1mm_NPTH"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6bdca3d4-9e17-4b8c-a9b0-0a70ec114ed3")
 			(effects
 				(font
 					(size 1 1)
@@ -1999,11 +1905,12 @@
 			(at 0 0)
 			(size 1.1 1.1)
 			(drill 1.1)
-			(layers "F&B.Cu" "*.Adhes" "*.Paste" "*.SilkS" "*.Mask" "Dwgs.User" "Eco1.User"
+			(layers "*.Cu" "*.Adhes" "*.Paste" "*.SilkS" "*.Mask" "Dwgs.User" "Eco1.User"
 				"Eco2.User"
 			)
 			(uuid "a022567e-ae21-470b-88b3-70803827376a")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Connector_Phoenix_MC:PhoenixContact_MCV_1,5_5-GF-3.5_1x05_P3.50mm_Vertical_ThreadedFlange_MountHole"
 		(layer "F.Cu")
@@ -2029,19 +1936,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "Connector_Phoenix_MC:PhoenixContact_MCV_1,5_5-GF-3.5_1x05_P3.50mm_Vertical_ThreadedFlange_MountHole"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fbef00ef-2787-4d0e-9cd5-e5faa5e1c57c")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -2077,28 +1971,6 @@
 		(sheetname "根目录")
 		(sheetfile "ralays_driver.kicad_sch")
 		(attr through_hole)
-		(fp_circle
-			(center 18.3 0)
-			(end 20.51 0)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(fill none)
-			(layer "B.SilkS")
-			(uuid "ed3e0beb-cee9-4f7a-9b42-1691270ad586")
-		)
-		(fp_circle
-			(center -4.3 0)
-			(end -2.09 0)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(fill none)
-			(layer "B.SilkS")
-			(uuid "422be336-9b9d-475f-bd20-8f7a863b54ac")
-		)
 		(fp_line
 			(start -2.6 -4.75)
 			(end -0.6 -4.75)
@@ -2911,7 +2783,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "F.SilkS")
 			(uuid "87d68fb8-136b-497c-8f95-b607b5ec82c9")
 		)
@@ -2922,9 +2794,31 @@
 				(width 0.12)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "F.SilkS")
 			(uuid "1007fe5d-d09f-4b07-ae72-80573aee0a55")
+		)
+		(fp_circle
+			(center 18.3 0)
+			(end 20.51 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.SilkS")
+			(uuid "ed3e0beb-cee9-4f7a-9b42-1691270ad586")
+		)
+		(fp_circle
+			(center -4.3 0)
+			(end -2.09 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.SilkS")
+			(uuid "422be336-9b9d-475f-bd20-8f7a863b54ac")
 		)
 		(fp_circle
 			(center 18.3 0)
@@ -2933,7 +2827,7 @@
 				(width 0.05)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "B.CrtYd")
 			(uuid "85cc7480-e8d8-4c95-b05a-92dc077a3eb5")
 		)
@@ -2944,7 +2838,7 @@
 				(width 0.05)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "B.CrtYd")
 			(uuid "e6642354-e04c-4bd5-80a7-a201dd2126ef")
 		)
@@ -2995,7 +2889,7 @@
 				(width 0.1)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "B.Fab")
 			(uuid "58b62d58-d099-4ae2-8497-0c04bfd98e66")
 		)
@@ -3006,7 +2900,7 @@
 				(width 0.1)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "B.Fab")
 			(uuid "2327fd99-9117-4b1b-9df3-f9865dda8607")
 		)
@@ -3191,6 +3085,7 @@
 			(pintype "passive")
 			(uuid "b732fb23-f727-49a3-8961-0dd024b31737")
 		)
+		(embedded_fonts no)
 		(model "${KICAD8_3DMODEL_DIR}/Connector_Phoenix_MC.3dshapes/PhoenixContact_MCV_1,5_5-GF-3.5_1x05_P3.50mm_Vertical_ThreadedFlange_MountHole.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -3227,19 +3122,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0f1485b8-c362-44dc-9879-6a39ec71b589")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -3389,7 +3271,7 @@
 		(pad "1" smd roundrect
 			(at -0.825 0 90)
 			(size 0.8 0.95)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net 12 "Net-(D6-A)")
 			(pintype "passive")
@@ -3398,12 +3280,13 @@
 		(pad "2" smd roundrect
 			(at 0.825 0 90)
 			(size 0.8 0.95)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net 1 "+5V")
 			(pintype "passive")
 			(uuid "c65c57d0-e8ce-4edb-b95c-03e0a5a81b06")
 		)
+		(embedded_fonts no)
 		(model "${KICAD8_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -3440,19 +3323,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "75bc97b4-5494-4d4f-8856-d5325ef77fcf")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -3495,7 +3365,7 @@
 				(width 0.15)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "Cmts.User")
 			(uuid "ddf0440f-4563-40fe-8d64-334a811e2803")
 		)
@@ -3506,7 +3376,7 @@
 				(width 0.05)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "F.CrtYd")
 			(uuid "7046b96d-096d-45d0-9cec-11263cdef729")
 		)
@@ -3529,6 +3399,7 @@
 			(remove_unused_layers no)
 			(uuid "4b1fc189-37cb-4015-8003-e649748f9228")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "MountingHole:MountingHole_4.5mm_Pad_TopBottom"
 		(layer "F.Cu")
@@ -3554,19 +3425,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_4.5mm_Pad_TopBottom"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8fe7e4f0-468b-4cbb-ae31-e3a584d276c7")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -3610,7 +3468,7 @@
 				(width 0.15)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "Cmts.User")
 			(uuid "2d1ef578-fc4e-4461-ae4c-5669a241605f")
 		)
@@ -3621,7 +3479,7 @@
 				(width 0.05)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "F.CrtYd")
 			(uuid "3409f9c8-a742-4853-a0e5-deae64c7dd03")
 		)
@@ -3666,6 +3524,7 @@
 			(pintype "input")
 			(uuid "2cc31464-b0ae-4c5a-a153-1de02686eca1")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
 		(layer "F.Cu")
@@ -3674,7 +3533,7 @@
 		(descr "Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=10.16mm, , length*diameter=5.2*2.7mm^2, , http://www.diodes.com/_files/packages/DO-41%20(Plastic).pdf")
 		(tags "Diode DO-41_SOD81 series Axial Horizontal pin pitch 10.16mm  length 5.2mm diameter 2.7mm")
 		(property "Reference" "D15"
-			(at 0.33 2.625 360)
+			(at 0.33 2.625 0)
 			(layer "F.SilkS")
 			(uuid "0a92aa6a-13bb-4230-971f-c55a27804ba5")
 			(effects
@@ -3685,25 +3544,12 @@
 			)
 		)
 		(property "Value" "1N4007"
-			(at 5.08 2.47 360)
+			(at 5.08 2.47 0)
 			(layer "F.Fab")
 			(uuid "97ea767d-8232-4f99-bcc8-e1e926c6eaae")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d641d942-e757-44de-b5fc-14c9c1da0e5f")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -3986,7 +3832,7 @@
 			(uuid "1dff9345-fe9d-4a8d-81e0-e452f1c176c4")
 		)
 		(fp_text user "K"
-			(at -2.07 0.35 360)
+			(at -2.07 0.35 0)
 			(layer "F.SilkS")
 			(uuid "fd5f15dd-c0c2-4970-be24-644603c83574")
 			(effects
@@ -3997,7 +3843,7 @@
 			)
 		)
 		(fp_text user "K"
-			(at -1.9925 -1.235 360)
+			(at -1.9925 -1.235 0)
 			(layer "F.Fab")
 			(uuid "255deeba-a10e-4110-9251-4d23e905f25d")
 			(effects
@@ -4008,7 +3854,7 @@
 			)
 		)
 		(fp_text user "${REFERENCE}"
-			(at 5.47 0 360)
+			(at 5.47 0 0)
 			(layer "F.Fab")
 			(uuid "4b8fe247-27f5-4e72-9eac-1c8be110a6ae")
 			(effects
@@ -4040,6 +3886,7 @@
 			(pintype "passive")
 			(uuid "3521d379-427b-4755-9c73-0659137ccf9d")
 		)
+		(embedded_fonts no)
 		(model "${KICAD8_3DMODEL_DIR}/Diode_THT.3dshapes/D_DO-41_SOD81_P10.16mm_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -4080,21 +3927,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Relay_THT:Relay_SPDT_Omron-G5LE-1"
-			(at 0 0 -90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a0b75a5f-4190-4fb9-a5de-224b162efbe0")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Datasheet" "http://www.omron.com/ecb/products/pdf/en-g5le.pdf"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -4107,7 +3941,7 @@
 			)
 		)
 		(property "Description" "Omron G5LE relay, Miniature Single Pole, SPDT, 10A"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -4425,6 +4259,7 @@
 			(pintype "passive")
 			(uuid "c60f853b-701a-457b-90e3-017edd7745d2")
 		)
+		(embedded_fonts no)
 		(model "${KICAD8_3DMODEL_DIR}/Relay_THT.3dshapes/Relay_SPDT_Omron-G5LE-1.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -4461,19 +4296,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_4.5mm_Pad_TopBottom"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "19c936cd-d3e8-42f4-be1e-89c398735a0f")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -4517,7 +4339,7 @@
 				(width 0.15)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "Cmts.User")
 			(uuid "c966d15e-696b-4758-8759-06eca263fe30")
 		)
@@ -4528,7 +4350,7 @@
 				(width 0.05)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "F.CrtYd")
 			(uuid "a195702e-df97-4bf4-851b-16e564732971")
 		)
@@ -4572,6 +4394,7 @@
 			(pintype "input")
 			(uuid "12c8afad-0a59-41b2-89ad-fd9e61678be4")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "MountingHole:MountingHole_4.5mm_Pad_TopBottom"
 		(layer "F.Cu")
@@ -4597,19 +4420,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_4.5mm_Pad_TopBottom"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6640596f-8be1-4bf9-8a4c-68d260232a81")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -4653,7 +4463,7 @@
 				(width 0.15)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "Cmts.User")
 			(uuid "bab984a4-2991-4846-8a6e-f48aba0f23a0")
 		)
@@ -4664,7 +4474,7 @@
 				(width 0.05)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "F.CrtYd")
 			(uuid "6519fa0a-64b6-4afa-a026-dcd5375c3905")
 		)
@@ -4708,6 +4518,7 @@
 			(pintype "input")
 			(uuid "7e5acc0e-2d49-4dfb-9dcc-e63c2a4b09a7")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Connector_Phoenix_MC_HighVoltage:PhoenixContact_MCV_1,5_2-GF-5.08_1x02_P5.08mm_Vertical_ThreadedFlange_MountHole"
 		(layer "F.Cu")
@@ -4733,19 +4544,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "Connector_Phoenix_MC_HighVoltage:PhoenixContact_MCV_1,5_2-GF-5.08_1x02_P5.08mm_Vertical_ThreadedFlange_MountHole"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7ac5ec18-df6d-46d2-bf29-bb798658e7f7")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -4781,28 +4579,6 @@
 		(sheetname "根目录")
 		(sheetfile "ralays_driver.kicad_sch")
 		(attr through_hole)
-		(fp_circle
-			(center -4.5 0)
-			(end -2.29 0)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(fill none)
-			(layer "B.SilkS")
-			(uuid "47a8b474-2956-415d-a1f9-4e1f08770061")
-		)
-		(fp_circle
-			(center 9.58 0)
-			(end 11.79 0)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(fill none)
-			(layer "B.SilkS")
-			(uuid "9279daa1-793a-4d9c-8d9f-d9896644dd8e")
-		)
 		(fp_line
 			(start -7.21 -3.21)
 			(end -7.21 3.01)
@@ -5192,7 +4968,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "F.SilkS")
 			(uuid "02e7d06b-80c9-41ea-9734-b45f32c465fb")
 		)
@@ -5203,9 +4979,31 @@
 				(width 0.12)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "F.SilkS")
 			(uuid "4a6b256a-e263-4cf7-a3a2-8af5d5b489ab")
+		)
+		(fp_circle
+			(center -4.5 0)
+			(end -2.29 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.SilkS")
+			(uuid "47a8b474-2956-415d-a1f9-4e1f08770061")
+		)
+		(fp_circle
+			(center 9.58 0)
+			(end 11.79 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.SilkS")
+			(uuid "9279daa1-793a-4d9c-8d9f-d9896644dd8e")
 		)
 		(fp_circle
 			(center -4.5 0)
@@ -5214,7 +5012,7 @@
 				(width 0.05)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "B.CrtYd")
 			(uuid "29118f25-81f3-41a7-bf8c-450412d062ed")
 		)
@@ -5225,7 +5023,7 @@
 				(width 0.05)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "B.CrtYd")
 			(uuid "f8a99f90-daa0-41b0-b2d3-0fdbc9f478af")
 		)
@@ -5276,7 +5074,7 @@
 				(width 0.1)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "B.Fab")
 			(uuid "d1197e3a-26b7-40e0-bb50-f5724d797370")
 		)
@@ -5287,7 +5085,7 @@
 				(width 0.1)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "B.Fab")
 			(uuid "78b48a76-55dd-4b07-baf3-ce180de5bbda")
 		)
@@ -5439,6 +5237,7 @@
 			(pintype "passive")
 			(uuid "d29bfe21-5703-4245-99c5-f96e7b9afd0b")
 		)
+		(embedded_fonts no)
 		(model "${KICAD8_3DMODEL_DIR}/Connector_Phoenix_MC_HighVoltage.3dshapes/PhoenixContact_MCV_1,5_2-GF-5.08_1x02_P5.08mm_Vertical_ThreadedFlange_MountHole.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -5475,19 +5274,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b4431979-89f5-4429-8d9d-e0082a297850")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -5657,7 +5443,7 @@
 		(pad "1" smd roundrect
 			(at -0.7875 0 90)
 			(size 0.875 0.95)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net 2 "/input0")
 			(pinfunction "K")
@@ -5667,13 +5453,14 @@
 		(pad "2" smd roundrect
 			(at 0.7875 0 90)
 			(size 0.875 0.95)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net 11 "Net-(D2-A)")
 			(pinfunction "A")
 			(pintype "passive")
 			(uuid "beb44338-144b-4544-a9ce-bc8ed933b717")
 		)
+		(embedded_fonts no)
 		(model "${KICAD8_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -5710,19 +5497,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7885bc02-8bc4-4f9c-8a27-b2b673052bf2")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -5892,7 +5666,7 @@
 		(pad "1" smd roundrect
 			(at -0.7875 0 90)
 			(size 0.875 0.95)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net 5 "/input3")
 			(pinfunction "K")
@@ -5902,13 +5676,14 @@
 		(pad "2" smd roundrect
 			(at 0.7875 0 90)
 			(size 0.875 0.95)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net 14 "Net-(D14-A)")
 			(pinfunction "A")
 			(pintype "passive")
 			(uuid "6bd578d9-65f3-4d82-9b18-c4da1ca94529")
 		)
+		(embedded_fonts no)
 		(model "${KICAD8_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -5928,7 +5703,7 @@
 		(descr "Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=10.16mm, , length*diameter=5.2*2.7mm^2, , http://www.diodes.com/_files/packages/DO-41%20(Plastic).pdf")
 		(tags "Diode DO-41_SOD81 series Axial Horizontal pin pitch 10.16mm  length 5.2mm diameter 2.7mm")
 		(property "Reference" "D3"
-			(at 4.905 2.7 360)
+			(at 4.905 2.7 0)
 			(layer "F.SilkS")
 			(uuid "73c7c0d2-95ba-48c1-8ee3-b9e98bc218bf")
 			(effects
@@ -5939,25 +5714,12 @@
 			)
 		)
 		(property "Value" "1N4007"
-			(at 5.08 2.47 360)
+			(at 5.08 2.47 0)
 			(layer "F.Fab")
 			(uuid "f1914bc5-9238-4ca5-b40d-b5fb1245fc40")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "48a77f58-6141-4584-b409-85bd15de5f2c")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -6240,7 +6002,7 @@
 			(uuid "16741a04-d2ca-480f-92f0-2ba9da56c47e")
 		)
 		(fp_text user "K"
-			(at -0.045 2.5 360)
+			(at -0.045 2.5 0)
 			(layer "F.SilkS")
 			(uuid "9e5ce9a1-8675-4c2d-b073-eae9298ba467")
 			(effects
@@ -6251,7 +6013,7 @@
 			)
 		)
 		(fp_text user "K"
-			(at 0 -2.605 360)
+			(at 0 -2.605 0)
 			(layer "F.Fab")
 			(uuid "7e5bfa13-ab0f-47c1-9353-7c5d5d5d93d2")
 			(effects
@@ -6262,7 +6024,7 @@
 			)
 		)
 		(fp_text user "${REFERENCE}"
-			(at 5.47 0 360)
+			(at 5.47 0 0)
 			(layer "F.Fab")
 			(uuid "db1dd90b-fda6-4725-bc84-f39955a76b8c")
 			(effects
@@ -6294,6 +6056,7 @@
 			(pintype "passive")
 			(uuid "fa0b66c1-e506-4b62-8fd9-d1d250d18a36")
 		)
+		(embedded_fonts no)
 		(model "${KICAD8_3DMODEL_DIR}/Diode_THT.3dshapes/D_DO-41_SOD81_P10.16mm_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -6313,7 +6076,7 @@
 		(descr "Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=10.16mm, , length*diameter=5.2*2.7mm^2, , http://www.diodes.com/_files/packages/DO-41%20(Plastic).pdf")
 		(tags "Diode DO-41_SOD81 series Axial Horizontal pin pitch 10.16mm  length 5.2mm diameter 2.7mm")
 		(property "Reference" "D11"
-			(at 1.38 2.6 360)
+			(at 1.38 2.6 0)
 			(layer "F.SilkS")
 			(uuid "fbd42233-da6e-4a76-b85f-a669e319a214")
 			(effects
@@ -6324,25 +6087,12 @@
 			)
 		)
 		(property "Value" "1N4007"
-			(at 5.08 2.47 360)
+			(at 5.08 2.47 0)
 			(layer "F.Fab")
 			(uuid "d0036102-8b16-4502-85a8-58666d320fd9")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b981a740-a521-4fc7-9d2f-c0e29edd446c")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -6625,7 +6375,7 @@
 			(uuid "038ce795-ffdd-4c0a-817b-adcd5b70adaf")
 		)
 		(fp_text user "K"
-			(at -2.1925 -0.775 360)
+			(at -2.1925 -0.775 0)
 			(layer "F.SilkS")
 			(uuid "bbf6539c-b802-4437-bd61-e93f850f4038")
 			(effects
@@ -6636,7 +6386,7 @@
 			)
 		)
 		(fp_text user "K"
-			(at -2.1925 -0.775 360)
+			(at -2.1925 -0.775 0)
 			(layer "F.Fab")
 			(uuid "6e63de61-73ae-4675-97be-688c358f3091")
 			(effects
@@ -6647,7 +6397,7 @@
 			)
 		)
 		(fp_text user "${REFERENCE}"
-			(at 5.47 0 360)
+			(at 5.47 0 0)
 			(layer "F.Fab")
 			(uuid "6e767cfa-75ab-4a39-b439-d04c5bca0a37")
 			(effects
@@ -6679,6 +6429,7 @@
 			(pintype "passive")
 			(uuid "6996971d-bfa4-42ee-8141-f7bf48562845")
 		)
+		(embedded_fonts no)
 		(model "${KICAD8_3DMODEL_DIR}/Diode_THT.3dshapes/D_DO-41_SOD81_P10.16mm_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -6715,19 +6466,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "59b6578b-df47-48ec-b402-1e4ec93cbb3b")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -6877,7 +6615,7 @@
 		(pad "1" smd roundrect
 			(at -0.825 0 90)
 			(size 0.8 0.95)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net 13 "Net-(D10-A)")
 			(pintype "passive")
@@ -6886,12 +6624,13 @@
 		(pad "2" smd roundrect
 			(at 0.825 0 90)
 			(size 0.8 0.95)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net 1 "+5V")
 			(pintype "passive")
 			(uuid "b82a3a30-51a7-4dfd-8d6a-cd39ec7bc6c6")
 		)
+		(embedded_fonts no)
 		(model "${KICAD8_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -6932,21 +6671,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Relay_THT:Relay_SPDT_Omron-G5LE-1"
-			(at 0 0 -90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "711994bf-0d59-4fb5-bcbb-57c8e962207b")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Datasheet" "http://www.omron.com/ecb/products/pdf/en-g5le.pdf"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -6959,7 +6685,7 @@
 			)
 		)
 		(property "Description" "Omron G5LE relay, Miniature Single Pole, SPDT, 10A"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -7277,6 +7003,7 @@
 			(pintype "passive")
 			(uuid "75da43a4-5ecc-459b-9239-7d6c6ef17890")
 		)
+		(embedded_fonts no)
 		(model "${KICAD8_3DMODEL_DIR}/Relay_THT.3dshapes/Relay_SPDT_Omron-G5LE-1.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -7313,19 +7040,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e6c446ab-6ca5-45bb-87cb-985fc2d2ea0c")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -7495,7 +7209,7 @@
 		(pad "1" smd roundrect
 			(at -0.7875 0 90)
 			(size 0.875 0.95)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net 3 "/input1")
 			(pinfunction "K")
@@ -7505,13 +7219,14 @@
 		(pad "2" smd roundrect
 			(at 0.7875 0 90)
 			(size 0.875 0.95)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net 12 "Net-(D6-A)")
 			(pinfunction "A")
 			(pintype "passive")
 			(uuid "7ae7ca1b-b57d-4f2b-91d3-fd43e95cb111")
 		)
+		(embedded_fonts no)
 		(model "${KICAD8_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -7548,19 +7263,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_4.5mm_Pad_TopBottom"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ac7d81d2-05ad-4923-9453-aa0b4ed2b633")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -7604,7 +7306,7 @@
 				(width 0.15)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "Cmts.User")
 			(uuid "13281dd1-193b-49a8-a656-324777abc6d1")
 		)
@@ -7615,7 +7317,7 @@
 				(width 0.05)
 				(type solid)
 			)
-			(fill none)
+			(fill no)
 			(layer "F.CrtYd")
 			(uuid "e76e790f-ff5a-4b0a-8471-38622d43c39a")
 		)
@@ -7660,6 +7362,7 @@
 			(pintype "input")
 			(uuid "55e33511-38e4-4cfd-a9f6-3c4a7ddd1f98")
 		)
+		(embedded_fonts no)
 	)
 	(footprint "Relay_THT:Relay_SPDT_Omron-G5LE-1"
 		(layer "F.Cu")
@@ -7689,21 +7392,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Relay_THT:Relay_SPDT_Omron-G5LE-1"
-			(at 0 0 -90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6016e052-4066-436d-9260-132ad1480132")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Datasheet" "http://www.omron.com/ecb/products/pdf/en-g5le.pdf"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -7716,7 +7406,7 @@
 			)
 		)
 		(property "Description" "Omron G5LE relay, Miniature Single Pole, SPDT, 10A"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -8034,6 +7724,7 @@
 			(pintype "passive")
 			(uuid "06d023fb-677d-4f5a-a475-bbd1e8b18604")
 		)
+		(embedded_fonts no)
 		(model "${KICAD8_3DMODEL_DIR}/Relay_THT.3dshapes/Relay_SPDT_Omron-G5LE-1.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -8053,7 +7744,7 @@
 		(descr "Diode, DO-41_SOD81 series, Axial, Horizontal, pin pitch=10.16mm, , length*diameter=5.2*2.7mm^2, , http://www.diodes.com/_files/packages/DO-41%20(Plastic).pdf")
 		(tags "Diode DO-41_SOD81 series Axial Horizontal pin pitch 10.16mm  length 5.2mm diameter 2.7mm")
 		(property "Reference" "D7"
-			(at 0.83 2.8 360)
+			(at 0.83 2.8 0)
 			(layer "F.SilkS")
 			(uuid "84386f93-87b5-476f-9334-4c51c386d6af")
 			(effects
@@ -8064,25 +7755,12 @@
 			)
 		)
 		(property "Value" "1N4007"
-			(at 5.465 3.175 360)
+			(at 5.465 3.175 0)
 			(layer "F.Fab")
 			(uuid "7bcfa672-ef83-4b72-bd2b-0a401fe0c4ab")
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "68899432-002d-4b78-8116-01c11334b0c0")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -8365,7 +8043,7 @@
 			(uuid "f7b0237b-f727-4277-8f1b-5faeca38d346")
 		)
 		(fp_text user "K"
-			(at -2.2 -0.6 360)
+			(at -2.2 -0.6 0)
 			(layer "F.SilkS")
 			(uuid "62983433-13a6-4b4a-8075-96006ee41282")
 			(effects
@@ -8376,7 +8054,7 @@
 			)
 		)
 		(fp_text user "${REFERENCE}"
-			(at 5.47 0 360)
+			(at 5.47 0 0)
 			(layer "F.Fab")
 			(uuid "2e742e75-7563-4579-aae5-3be321ed45f8")
 			(effects
@@ -8387,7 +8065,7 @@
 			)
 		)
 		(fp_text user "K"
-			(at -2.2 -0.6 360)
+			(at -2.2 -0.6 0)
 			(layer "F.Fab")
 			(uuid "3f5f18d5-bb4d-4df2-be7d-39a96d228a54")
 			(effects
@@ -8419,6 +8097,7 @@
 			(pintype "passive")
 			(uuid "d5e1d51c-c371-473b-a1d4-ba4d9de57ca0")
 		)
+		(embedded_fonts no)
 		(model "${KICAD8_3DMODEL_DIR}/Diode_THT.3dshapes/D_DO-41_SOD81_P10.16mm_Horizontal.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -8455,19 +8134,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "994094c9-ab36-46ae-8cf6-48592e88e620")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -8617,7 +8283,7 @@
 		(pad "1" smd roundrect
 			(at -0.825 0 90)
 			(size 0.8 0.95)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net 11 "Net-(D2-A)")
 			(pintype "passive")
@@ -8626,12 +8292,13 @@
 		(pad "2" smd roundrect
 			(at 0.825 0 90)
 			(size 0.8 0.95)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net 1 "+5V")
 			(pintype "passive")
 			(uuid "798ffaf7-ae09-446f-a6eb-2a2b5594d900")
 		)
+		(embedded_fonts no)
 		(model "${KICAD8_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -8668,19 +8335,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e8cf88fd-e396-4cc4-9d10-2252e9ebd09a")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -8850,7 +8504,7 @@
 		(pad "1" smd roundrect
 			(at -0.7875 0 90)
 			(size 0.875 0.95)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net 4 "/input2")
 			(pinfunction "K")
@@ -8860,13 +8514,14 @@
 		(pad "2" smd roundrect
 			(at 0.7875 0 90)
 			(size 0.875 0.95)
-			(layers "F.Cu" "F.Paste" "F.Mask")
+			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net 13 "Net-(D10-A)")
 			(pinfunction "A")
 			(pintype "passive")
 			(uuid "4ac6e513-4d7b-4a1c-a863-96dcb08cac13")
 		)
+		(embedded_fonts no)
 		(model "${KICAD8_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.wrl"
 			(offset
 				(xyz 0 0 0)
@@ -8886,7 +8541,7 @@
 			(width 0.2)
 			(type default)
 		)
-		(fill none)
+		(fill no)
 		(layer "F.Cu")
 		(net 15)
 		(uuid "62985a75-8acc-43ea-900a-eb6278bc3b33")
@@ -8898,7 +8553,7 @@
 			(width 0.2)
 			(type default)
 		)
-		(fill none)
+		(fill no)
 		(layer "F.SilkS")
 		(uuid "9a4ca481-3469-48c5-8e60-153ab4430878")
 	)
@@ -8909,7 +8564,7 @@
 			(width 0.2)
 			(type default)
 		)
-		(fill none)
+		(fill no)
 		(layer "F.SilkS")
 		(uuid "b890c595-4991-40a1-8d72-3313c861ac48")
 	)
@@ -8920,7 +8575,7 @@
 			(width 0.1)
 			(type default)
 		)
-		(fill none)
+		(fill no)
 		(layer "Dwgs.User")
 		(uuid "1262bb80-e960-4bb2-b0aa-020960bcec94")
 	)
@@ -8931,7 +8586,7 @@
 			(width 0.1)
 			(type default)
 		)
-		(fill none)
+		(fill no)
 		(layer "Dwgs.User")
 		(uuid "1617ef06-b721-41bd-bbb4-fb3808457c72")
 	)
@@ -8942,7 +8597,7 @@
 			(width 0.1)
 			(type default)
 		)
-		(fill none)
+		(fill no)
 		(layer "Dwgs.User")
 		(uuid "4175f93f-ca96-4970-a04d-26c3678b1278")
 	)
@@ -8953,7 +8608,7 @@
 			(width 0.1)
 			(type default)
 		)
-		(fill none)
+		(fill no)
 		(layer "Dwgs.User")
 		(uuid "96003cab-18b1-44d9-a180-af55eec20491")
 	)
@@ -8964,7 +8619,7 @@
 			(width 0.1)
 			(type default)
 		)
-		(fill none)
+		(fill no)
 		(layer "Dwgs.User")
 		(uuid "990c8ca6-42b5-4f41-b444-31fd716c9a66")
 	)
@@ -8975,7 +8630,7 @@
 			(width 0.1)
 			(type default)
 		)
-		(fill none)
+		(fill no)
 		(layer "Dwgs.User")
 		(uuid "9deb50c3-df07-4e14-94ed-cbee65554ddf")
 	)
@@ -9062,18 +8717,6 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "c32685dd-e744-414c-90f8-9e7486704221")
-	)
-	(gr_text "LonYu\nEworld\nralay_driver\n2025-04-21\nV0.3.0"
-		(at 156.2 85.175 0)
-		(layer "B.SilkS")
-		(uuid "1f9af282-ac98-4685-953b-9368f379a511")
-		(effects
-			(font
-				(size 2 2)
-				(thickness 0.2)
-			)
-			(justify left bottom mirror)
-		)
 	)
 	(gr_text "OUT0"
 		(at 68.625 89 0)
@@ -9229,6 +8872,18 @@
 				(thickness 0.2)
 			)
 			(justify left bottom)
+		)
+	)
+	(gr_text "LonYu\nEworld\nralay_driver\n2025-04-21\nV0.3.0"
+		(at 156.2 85.175 0)
+		(layer "B.SilkS")
+		(uuid "1f9af282-ac98-4685-953b-9368f379a511")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.2)
+			)
+			(justify left bottom mirror)
 		)
 	)
 	(gr_text "M2.5_MOUNT"
@@ -10966,7 +10621,7 @@
 	(zone
 		(net 15)
 		(net_name "+24V")
-		(layers "F&B.Cu")
+		(layers "F.Cu" "B.Cu")
 		(uuid "3939b6d2-bd64-4038-b87b-7019452c2b13")
 		(hatch edge 0.5)
 		(priority 1)
@@ -11006,7 +10661,7 @@
 	(zone
 		(net 10)
 		(net_name "GND")
-		(layers "F&B.Cu")
+		(layers "F.Cu" "B.Cu")
 		(uuid "bb8f7d27-4eb1-4fe4-ae27-e96a6e3151b3")
 		(hatch edge 0.5)
 		(connect_pads
@@ -11106,4 +10761,5 @@
 			)
 		)
 	)
+	(embedded_fonts no)
 )
