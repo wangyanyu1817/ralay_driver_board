@@ -188,7 +188,9 @@
         }
       ],
       "track_widths": [
-        0.0
+        0.0,
+        1.0,
+        2.0
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -492,7 +494,6 @@
         "bus_width": 12,
         "clearance": 1.0,
         "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
@@ -501,7 +502,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 2.0,
+        "track_width": 2.5,
         "via_diameter": 3.0,
         "via_drill": 2.5,
         "wire_width": 6

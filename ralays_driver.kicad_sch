@@ -176,6 +176,255 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:Conn_01x04_Socket"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x04_Socket"
+				(at 0 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x04, script generated"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x04_Socket_1_1"
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy -0.508 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -2.54) (xy -0.508 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -5.08) (xy -0.508 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 2.032)
+					(mid -0.5058 2.54)
+					(end 0 3.048)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -0.508)
+					(mid -0.5058 0)
+					(end 0 0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -3.048)
+					(mid -0.5058 -2.54)
+					(end 0 -2.032)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -5.588)
+					(mid -0.5058 -5.08)
+					(end 0 -4.572)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Conn_01x05_Socket"
 			(pin_names
 				(offset 1.016)
@@ -550,113 +799,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Mechanical:MountingHole_Pad"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim yes)
-			(in_bom no)
-			(on_board yes)
-			(property "Reference" "H"
-				(at 0 6.35 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "MountingHole_Pad"
-				(at 0 4.445 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Mounting Hole with connection"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "mounting hole"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "MountingHole*Pad*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "MountingHole_Pad_0_1"
-				(circle
-					(center 0 1.27)
-					(radius 1.27)
-					(stroke
-						(width 1.27)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "MountingHole_Pad_1_1"
-				(pin input line
-					(at 0 -2.54 90)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 	)
 	(junction
 		(at 91.44 119.38)
@@ -843,16 +985,6 @@
 			(type default)
 		)
 		(uuid "ef2ebb8c-80f5-46ff-a789-365f601949b6")
-	)
-	(wire
-		(pts
-			(xy 125.73 63.5) (xy 127 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0879654c-9417-417a-9d2b-0af8e9bdbaf6")
 	)
 	(wire
 		(pts
@@ -1264,16 +1396,6 @@
 		)
 		(uuid "c2a9e6b1-7ffb-48f1-b2fb-a0ee0c1235db")
 	)
-	(wire
-		(pts
-			(xy 125.73 85.09) (xy 127 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca6107a2-dda8-4f10-9ad2-486e99e85acb")
-	)
 	(bus
 		(pts
 			(xy 133.35 95.25) (xy 177.8 95.25)
@@ -1374,26 +1496,6 @@
 		)
 		(uuid "f5ebee02-afd2-4eb7-9dc1-1b7f57af421c")
 	)
-	(wire
-		(pts
-			(xy 125.73 78.74) (xy 127 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f6024c1a-1e84-418d-a32f-da595cc8b39c")
-	)
-	(wire
-		(pts
-			(xy 125.73 71.12) (xy 127 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f6bec391-8093-4321-b979-0b3fecabea4d")
-	)
 	(bus
 		(pts
 			(xy 43.18 109.22) (xy 43.18 119.38)
@@ -1415,14 +1517,14 @@
 		(uuid "fc133468-d350-4d36-b75a-32b8b42ce191")
 	)
 	(label "input2"
-		(at 227.33 128.27 180)
+		(at 227.33 125.73 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "114fc118-5752-4f77-8861-3f2de025830f")
+		(uuid "111145ae-a3a4-4bb8-8efb-a897541e1fc1")
 	)
 	(label "input2"
 		(at 146.05 106.68 180)
@@ -1433,6 +1535,16 @@
 			(justify right bottom)
 		)
 		(uuid "14e6c641-bd2f-47e4-ab64-8307eb1e0e20")
+	)
+	(label "input3"
+		(at 227.33 123.19 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "25eb8ccd-adb8-42f5-8bc7-28fc975dac53")
 	)
 	(label "input[0..3]"
 		(at 217.17 119.38 180)
@@ -1463,6 +1575,16 @@
 			(justify right bottom)
 		)
 		(uuid "559e1b12-6681-4d68-8130-7cdfe98f8acd")
+	)
+	(label "input1"
+		(at 227.33 128.27 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5cf9e42e-20f5-4757-9326-3ca91b12f1c4")
 	)
 	(label "OUT2"
 		(at 224.79 90.17 180)
@@ -1504,16 +1626,6 @@
 		)
 		(uuid "af9f445f-9a95-4efa-9609-3a196d55b06f")
 	)
-	(label "input1"
-		(at 227.33 125.73 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ba5cdffc-3ab0-45f8-812f-ec7a1ffc7133")
-	)
 	(label "OUT1"
 		(at 125.73 105.41 0)
 		(effects
@@ -1554,16 +1666,6 @@
 		)
 		(uuid "d4e724fd-a525-4201-af2b-fd06077ac759")
 	)
-	(label "input3"
-		(at 227.33 130.81 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "df46be65-a603-425c-8695-6960860e0737")
-	)
 	(label "input0"
 		(at 54.61 106.68 180)
 		(effects
@@ -1574,16 +1676,6 @@
 		)
 		(uuid "e52666c2-ea2d-4500-a254-9cbfd692b046")
 	)
-	(label "input0"
-		(at 227.33 123.19 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f196f425-b795-4cf6-94b4-98e33448786a")
-	)
 	(label "input1"
 		(at 100.33 106.68 180)
 		(effects
@@ -1593,6 +1685,16 @@
 			(justify right bottom)
 		)
 		(uuid "f5425296-a2e7-45fe-ba5a-eee4c507b548")
+	)
+	(label "input0"
+		(at 227.33 130.81 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f6083b3c-b1a3-48bc-a176-8e4d616949d7")
 	)
 	(global_label "+5V"
 		(shape input)
@@ -1673,28 +1775,6 @@
 		(uuid "2a193175-926c-40df-9d75-e7d60baf4b48")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 45.2143 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape input)
-		(at 125.73 78.74 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3ea133bc-2f99-48ec-8c67-19fa3f9210f3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 118.8743 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1792,28 +1872,6 @@
 			)
 		)
 	)
-	(global_label "GND"
-		(shape input)
-		(at 125.73 85.09 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6d7c3053-0887-4a6a-a3ec-7136316d7e81")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 118.8743 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "+24V"
 		(shape input)
 		(at 72.39 102.87 0)
@@ -1832,6 +1890,28 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 168.91 81.28 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8867ee43-2f2f-4016-be37-c40767936626")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 162.0543 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -1858,9 +1938,9 @@
 			)
 		)
 	)
-	(global_label "+24V"
+	(global_label "GND"
 		(shape input)
-		(at 125.73 71.12 180)
+		(at 168.91 74.93 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1868,9 +1948,9 @@
 			)
 			(justify right)
 		)
-		(uuid "a4dffa52-5f50-42fa-9107-f6ee1d9b8b1c")
+		(uuid "9b99921e-2b89-414c-a943-75174b8e0bc3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 117.6648 71.12 0)
+			(at 162.0543 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1904,7 +1984,7 @@
 	)
 	(global_label "+24V"
 		(shape input)
-		(at 125.73 63.5 180)
+		(at 168.91 78.74 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1912,9 +1992,31 @@
 			)
 			(justify right)
 		)
-		(uuid "da358172-33bd-40a8-b156-0032c942d21d")
+		(uuid "d03a5c81-4b1e-4eaf-bc9b-9f96f01e8e17")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 117.6648 63.5 0)
+			(at 160.8448 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "+24V"
+		(shape input)
+		(at 168.91 72.39 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e8d06bbd-6c32-4ab2-817d-5d9b2cb112e0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 160.8448 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2033,25 +2135,16 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x02_Socket")
-		(at 233.68 85.09 0)
+		(lib_id "Connector:Conn_01x04_Socket")
+		(at 233.68 87.63 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "1d6468f2-f82a-4d61-8223-376f2662ed4f")
-		(property "Reference" "J2"
-			(at 234.95 85.0899 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x02_Socket"
+		(uuid "1421d167-6fff-4d29-a6f9-e034eb7f01d4")
+		(property "Reference" "J3"
 			(at 234.95 87.6299 0)
 			(effects
 				(font
@@ -2060,8 +2153,17 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Phoenix_MC_HighVoltage:PhoenixContact_MCV_1,5_2-GF-5.08_1x02_P5.08mm_Vertical_ThreadedFlange_MountHole"
-			(at 233.68 85.09 0)
+		(property "Value" "Conn_01x04_Socket"
+			(at 234.95 90.1699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_Phoenix_MC:PhoenixContact_MCV_1,5_4-G-3.5_1x04_P3.50mm_Vertical"
+			(at 233.68 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2070,7 +2172,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 233.68 85.09 0)
+			(at 233.68 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2078,8 +2180,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 233.68 85.09 0)
+		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 233.68 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2088,15 +2190,21 @@
 			)
 		)
 		(pin "1"
-			(uuid "4a244de7-a126-4a52-9b22-0ef0dd3011d2")
+			(uuid "0f8656b6-aacf-4906-b90f-d2d867e88053")
+		)
+		(pin "3"
+			(uuid "d49b2944-b73a-442b-8a17-9be610f60428")
 		)
 		(pin "2"
-			(uuid "13933b2f-2bd3-4833-9fed-0ed62887d266")
+			(uuid "166e8af0-2807-43fa-89a4-e9fcb4a552bf")
+		)
+		(pin "4"
+			(uuid "87510f58-2074-4cc4-bc63-44e43eefa4b0")
 		)
 		(instances
 			(project ""
 				(path "/001e153b-bcb4-4739-a368-4544d80703ad"
-					(reference "J2")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -2167,17 +2275,17 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 129.54 78.74 270)
+		(lib_id "Connector:Conn_01x02_Socket")
+		(at 173.99 72.39 0)
 		(unit 1)
-		(exclude_from_sim yes)
-		(in_bom no)
+		(exclude_from_sim no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "2f025a70-7eec-4f17-b8e3-25446d7c91b9")
-		(property "Reference" "H7"
-			(at 133.35 77.4699 90)
+		(uuid "4b8ad267-5574-4d71-93d1-c4a52f5c5b77")
+		(property "Reference" "J5"
+			(at 175.26 72.3899 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2185,8 +2293,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MountingHole_Pad"
-			(at 133.35 80.0099 90)
+		(property "Value" "Conn_01x02_Socket"
+			(at 175.26 74.9299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2194,8 +2302,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_4.5mm_Pad_TopBottom"
-			(at 129.54 78.74 0)
+		(property "Footprint" "Connector_Phoenix_MC:PhoenixContact_MCV_1,5_2-G-3.5_1x02_P3.50mm_Vertical"
+			(at 173.99 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2204,7 +2312,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 129.54 78.74 0)
+			(at 173.99 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2212,8 +2320,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Mounting Hole with connection"
-			(at 129.54 78.74 0)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 173.99 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2222,29 +2330,32 @@
 			)
 		)
 		(pin "1"
-			(uuid "54b1aa72-1800-4f93-a398-c3b37c3b7e24")
+			(uuid "bffd6db7-074b-48f2-9247-ee242ed10591")
+		)
+		(pin "2"
+			(uuid "ad2d666b-fe34-4b84-a827-7f2eb92bb870")
 		)
 		(instances
 			(project "ralays_driver"
 				(path "/001e153b-bcb4-4739-a368-4544d80703ad"
-					(reference "H7")
+					(reference "J5")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 129.54 85.09 270)
+		(lib_id "Connector:Conn_01x02_Socket")
+		(at 173.99 78.74 0)
 		(unit 1)
-		(exclude_from_sim yes)
-		(in_bom no)
+		(exclude_from_sim no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "3f8bae18-1b5a-46e5-8ad8-4284b3cf7ab2")
-		(property "Reference" "H8"
-			(at 133.35 83.8199 90)
+		(uuid "a42993f8-6aa0-4ff3-ae8b-15ef8a0301ac")
+		(property "Reference" "J4"
+			(at 175.26 78.7399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2252,8 +2363,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MountingHole_Pad"
-			(at 133.35 86.3599 90)
+		(property "Value" "XH2.54"
+			(at 175.26 81.2799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2261,8 +2372,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_4.5mm_Pad_TopBottom"
-			(at 129.54 85.09 0)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal"
+			(at 173.99 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2271,7 +2382,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 129.54 85.09 0)
+			(at 173.99 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2279,8 +2390,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Mounting Hole with connection"
-			(at 129.54 85.09 0)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 173.99 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2289,12 +2400,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "d76f841f-b0f5-4c39-b68f-5ee832696214")
+			(uuid "4aeafe3a-f541-439e-b891-15584d811a9c")
+		)
+		(pin "2"
+			(uuid "4cd73fd4-a152-4acd-8ddc-6beb6a02f499")
 		)
 		(instances
 			(project "ralays_driver"
 				(path "/001e153b-bcb4-4739-a368-4544d80703ad"
-					(reference "H8")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -2319,7 +2433,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x05_Socket"
+		(property "Value" "XH2.54"
 			(at 233.68 126.9999 0)
 			(effects
 				(font
@@ -2328,7 +2442,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Phoenix_MC:PhoenixContact_MCV_1,5_5-GF-3.5_1x05_P3.50mm_Vertical_ThreadedFlange_MountHole"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Horizontal"
 			(at 232.41 125.73 0)
 			(effects
 				(font
@@ -2438,210 +2552,6 @@
 			(project "ralays_driver"
 				(path "/001e153b-bcb4-4739-a368-4544d80703ad"
 					(reference "H3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 129.54 63.5 270)
-		(unit 1)
-		(exclude_from_sim yes)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c2ffedc4-ab2e-402e-b65c-a9982d04dcdc")
-		(property "Reference" "H5"
-			(at 133.35 62.2299 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole_Pad"
-			(at 133.35 64.7699 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_4.5mm_Pad_TopBottom"
-			(at 129.54 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 129.54 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Mounting Hole with connection"
-			(at 129.54 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "738fa0f8-b8cd-4d4f-85b9-cdb119ef619c")
-		)
-		(instances
-			(project "ralays_driver"
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad"
-					(reference "H5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 129.54 71.12 270)
-		(unit 1)
-		(exclude_from_sim yes)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cf39b635-2eeb-41ea-9a24-e672ed5a49e7")
-		(property "Reference" "H6"
-			(at 133.35 69.8499 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole_Pad"
-			(at 133.35 72.3899 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_4.5mm_Pad_TopBottom"
-			(at 129.54 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 129.54 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Mounting Hole with connection"
-			(at 129.54 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "610170b4-dd38-4398-a4fc-f7362cba3dbb")
-		)
-		(instances
-			(project "ralays_driver"
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad"
-					(reference "H6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x02_Socket")
-		(at 233.68 90.17 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cf3a968d-cb39-4138-a6b2-51150c622bdd")
-		(property "Reference" "J3"
-			(at 234.95 90.1699 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x02_Socket"
-			(at 234.95 92.7099 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_Phoenix_MC_HighVoltage:PhoenixContact_MCV_1,5_2-GF-5.08_1x02_P5.08mm_Vertical_ThreadedFlange_MountHole"
-			(at 233.68 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 233.68 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 233.68 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "53f379b2-d032-4bbb-a83e-13ad8c6f89e4")
-		)
-		(pin "2"
-			(uuid "28c11958-6169-4a45-a868-32ad0bf6a626")
-		)
-		(instances
-			(project "ralays_driver"
-				(path "/001e153b-bcb4-4739-a368-4544d80703ad"
-					(reference "J3")
 					(unit 1)
 				)
 			)
